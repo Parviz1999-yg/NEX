@@ -1,3 +1,9 @@
+## 0.14.1 — Asset cache fix
+
+- HTML sahifasidagi JavaScript havolasi 0.13.0 eski cache kalitidan 0.14.1 ga yangilandi; CSS va JS uchun yagona versiya kaliti ishlatiladi.
+- Bu eski brauzer keshidan avvalgi MI skriptini yuklash ehtimolini bartaraf etadi.
+- JavaScript sintaksisi tekshirildi; haqiqiy Android/WebGL brauzer sinovi hali bajarilmagan.
+
 ## 0.14.0 — Unified mobile interface
 
 - Yagona mobil interfeys: to‘q ko‘k gradient, moviy konturlar, yumaloq panellar, bir xil tugma va maydon uslubi. MI mazmuniy funksiyalari va alohida 3D preview saqlandi.
