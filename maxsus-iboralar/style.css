@@ -95,3 +95,44 @@ input:focus,select:focus,textarea:focus{border-color:#83d9ff!important;box-shado
   .primary-btn,.secondary-btn,.btn{min-height:50px}
   .wizard-actions,.actions{gap:9px}
 }
+
+/* MI v0.14.4 — final studio rebuilt to match the TA control workflow */
+.mi-final-layout{grid-template-columns:minmax(0,1fr) minmax(280px,360px)!important;align-items:start;gap:18px!important}
+.mi-final-layout .studio-controls{grid-column:1;grid-row:1;display:grid;gap:12px;min-width:0}
+.mi-final-layout .preview-wrap{grid-column:2;grid-row:1;position:sticky;top:86px;min-width:0;width:100%;max-width:360px;justify-self:center}
+.mi-final-layout .studio-card{padding:16px!important;background:linear-gradient(150deg,#132f52,#08182f)!important;border:1px solid #315b88!important;border-radius:20px!important}
+.mi-final-layout .final-summary{font-size:13px;line-height:1.7;overflow-wrap:anywhere}
+.mi-final-layout .scene-duration-control label{display:block;margin:0 0 10px;font-size:14px;font-weight:850}
+.mi-final-layout .duration-row{display:flex;align-items:center;gap:12px}
+.mi-final-layout .duration-row input{flex:1;min-width:0;accent-color:#79dfff}
+.mi-final-layout .duration-row output{min-width:96px;text-align:right;color:#a7e8ff;font-weight:900}
+.mi-final-layout .duration-summary{margin:10px 0 0;color:#b2c8e2;font-size:12px;line-height:1.55}
+.mi-final-layout #shuffleBackground{width:100%;min-height:54px;font-weight:900}
+.mi-final-layout .scene-picker{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.mi-final-layout .scene-picker button{min-height:48px;display:flex;justify-content:space-between;align-items:center;gap:5px;padding:9px 11px;border:1px solid #315b88;border-radius:12px;background:#081a34;color:#eaf6ff;font-size:11px;font-weight:850}
+.mi-final-layout .scene-picker button.active{background:linear-gradient(120deg,#168cff,#0f4e8b);border-color:#a7e6ff;color:#fff;box-shadow:0 0 16px #168cff30}
+.mi-final-layout .scene-picker button.outro{grid-column:1/-1;background:linear-gradient(100deg,#183c63,#0b1b35);border-color:#6aa6d5}
+.mi-final-layout .active-scene-card textarea{width:100%;resize:vertical;min-height:84px;padding:12px;line-height:1.5}
+.mi-final-layout .preview{width:100%;aspect-ratio:9/16;background:#06142b;border:1px solid #65baff;border-radius:18px;box-shadow:0 16px 44px #0006,0 0 24px #168cff20}
+.mi-final-layout .preview-top{color:#a9dfff;font-weight:800;letter-spacing:.12em}
+.mi-final-layout .play-controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.mi-final-layout #clock{font-variant-numeric:tabular-nums;color:#d9efff}
+.mi-final-layout .record-tip{font-size:10px;color:#a9c4e2;margin-left:auto}
+.mi-final-layout .bottom-actions{justify-content:space-between;gap:10px}
+body.recording-mode{overflow:hidden;background:#000!important}
+body.recording-mode .topbar,body.recording-mode .steps,body.recording-mode .side-info,body.recording-mode .footer,body.recording-mode .section-head,body.recording-mode .studio-controls,body.recording-mode .bottom-actions,body.recording-mode .preview-top{display:none!important}
+body.recording-mode main{width:100%;max-width:none;margin:0;padding:0}
+body.recording-mode .step-panel[data-panel="6"]{position:fixed;inset:0;z-index:9998;padding:0!important;background:#000!important;border:0!important}
+body.recording-mode .mi-final-layout{display:block!important}
+body.recording-mode .preview-wrap{position:fixed!important;inset:0!important;z-index:9999;width:100vw!important;height:100dvh!important;max-width:none!important;margin:0!important;padding:0!important;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#000!important}
+body.recording-mode .preview{width:min(100vw,56.25dvh)!important;height:min(100dvh,177.78vw)!important;aspect-ratio:9/16!important;flex:none;border:0!important;border-radius:0!important;box-shadow:none!important}
+body.recording-mode .play-controls{position:fixed;bottom:max(18px,env(safe-area-inset-bottom));left:0;right:0;z-index:10000;justify-content:center;padding:10px}
+body.recording-mode #clock,body.recording-mode .record-tip{display:none}
+body.recording-mode #recordExit{display:inline-flex!important;position:fixed;right:14px;top:max(14px,env(safe-area-inset-top));z-index:10001}
+@media(max-width:760px){
+ .mi-final-layout{grid-template-columns:minmax(0,1fr)!important}
+ .mi-final-layout .studio-controls{grid-column:1;grid-row:1}
+ .mi-final-layout .preview-wrap{grid-column:1;grid-row:2;position:static;width:min(100%,340px);max-width:340px}
+ .mi-final-layout .studio-card{padding:14px!important}
+ .mi-final-layout .scene-picker{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
