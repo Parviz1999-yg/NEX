@@ -1,3 +1,9 @@
+## 0.14.2 — Restore seven-stage wizard
+
+- Avvalgi sessiya yettinchi bosqichda saqlangan bo‘lsa ham, sahifa qayta ochilganda endi birinchi bosqich ko‘rsatiladi.
+- Saqlangan ibora, HOOK, ssenariy, vizual profil va sozlamalar o‘chirilmaydi; yettinchi bosqichga qayta o‘tish mumkin.
+- Barcha yetti bosqich navigatsiyasi saqlanadi.
+
 ## 0.14.1 — Asset cache fix
 
 - HTML sahifasidagi JavaScript havolasi 0.13.0 eski cache kalitidan 0.14.1 ga yangilandi; CSS va JS uchun yagona versiya kaliti ishlatiladi.
