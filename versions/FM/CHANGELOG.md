@@ -1,3 +1,9 @@
+## [0.10.0] — 2026-11-29
+
+- FM formasi, manba rasmi, ssenariy, sahna matnlari, davomiylik va vizual sozlamalar sahifa yangilanganda sessiya doirasida tiklanadi.
+- «Yangi Reels» bosilganda tasdiq so‘raladi; tasdiqlansa joriy ish tozalanadi, bekor qilinsa saqlanadi.
+- Doimiy server bazasi yoki MP4 eksporti qo‘shilmadi; telefon ekran yozuvi oqimi saqlandi.
+
 ## [0.9.9] — 2026-11-22
 
 - Qidiruv so‘rovi va qidiruv joyi muhim izlanish yo‘riqnomasi sifatida saqlandi; ular studiya xulosasida ko‘rsatiladi. NEX avtomatik internet qidiruvi bajarmasligi forma matnida ochiq aytiladi.
