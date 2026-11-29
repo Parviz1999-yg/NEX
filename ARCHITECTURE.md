@@ -294,3 +294,19 @@ Ushbu band 6.2–6.10 dagi dastlabki besh sahnali konsepsiyani amalga oshirish u
 ### MI v0.11.1 — ibora-markazli tahrir
 
 MI da asosiy vizual va mazmuniy obyekt — ibora. Muallif ma’lumoti ikkilamchi va ixcham: ism hamda ixtiyoriy yashagan yillari; tarjimayi hol, kasb, mamlakat va asarlar maydonlari ishlatilmaydi. Muallif nomi majburiy emas. IBORA sahnasi 6,5 soniya va yirikroq tipografik urg‘u oladi; MUALLIF sahnasi 2,5 soniyalik qisqa atributsiya. MA’NO va KONTEKST iborani ochib beruvchi yordamchi sahnalardir.
+
+
+### 6.12 MI v0.12.0 — studiya sozlamalari va yetti bosqichli yakuniy oqim
+
+MI wizard avvalgi NEX studiyalarining boshqaruv tartibiga moslashtirildi:
+1. **IBORA:** ibora, majburiy qo‘lda yoziladigan HOOK, ixcham muallif atributsiyasi va talqin.
+2. **SSENARIY:** olti sahna; HOOK foydalanuvchi matnidan olinadi, qolgan sahnalar boshlang‘ich shaklda tuziladi va tahrirlanadi.
+3. **OHANG:** bayon uslubi va auditoriya.
+4. **VIZUAL USLUB:** Gibrid (standart), Cinematic 3D, Kinetic Typography, Editorial/Magazine yoki Futuristic Motion.
+5. **RANG PALETRASI:** NEX studiyalaridagi sakkiz rang to‘plamidan tanlash.
+6. **ANIMATSIYA:** Aqlli avtomatik (standart), Silliq, Dinamik, Kinematik, Ijodiy yoki Aralash; intensivlik va tezlik slayderlari qo‘shimcha boshqaruv beradi.
+7. **STUDIO:** olti sahnali timeline, faol sahna matni/vaqt tahriri, 9:16 jonli preview, umumiy davomiylik va 5,2 soniyalik NEX outro.
+
+HOOK uchun avtomatik fallback qat’iy olib tashlangan. HOOK bo‘sh bo‘lsa, ssenariy va yakuniy studiyaga o‘tish bloklanadi. Ssenariyni qayta yig‘ish foydalanuvchi yozgan HOOK matnini saqlaydi. Visual style, palette va animation qiymatlari modulga xos `sessionStorage` holatida saqlanadi. MI 0.11.1 sessiyasida oldingi `page=4` studio holati yangi yetti bosqichli oqimdagi `page=6` ga ko‘chiriladi; yangi sessiya sxemasi bu migratsiyani faqat eski saqlangan ma’lumotga qo‘llaydi.
+
+Aqlli avtomatik animatsiya tanlangan vizual profilga qarab reveal va 3D aylanish tezligini moslaydi; qolgan rejimlar harakat ritmini belgilaydi. Rang palitrasi 2D fon, tipografika urg‘usi va yorug‘lik aksentlariga tatbiq etiladi. Gibrid yo‘nalish 2D matn/fon va shaffof WebGL dekor qatlamini saqlaydi. Real Android/desktop brauzer va WebGL sinovi hali bajarilishi kerak.
