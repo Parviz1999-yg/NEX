@@ -29,3 +29,13 @@
 
 - Mustaqil MI modulining boshlang‘ich versiyasi.
 - Ushbu boshlang‘ich qayd oldingi umumiy CHANGELOG tarixidan ko‘chirilgan to‘liq modul tarixini anglatmaydi; keyingi modulga tegishli o‘zgarishlar shu faylda alohida qayd etiladi.
+
+
+## [0.12.0] — 2026-11-29
+
+- MI oqimi avvalgi NEX studiyalariga mos yetti bosqichga ajratildi: IBORA → SSENARIY → OHANG → VIZUAL USLUB → RANG PALETRASI → ANIMATSIYA → STUDIO.
+- HOOK majburiy qo‘lda kiritiladi; avtomatik hook fallback olib tashlandi. Ssenariyni qayta yig‘ish muallif yozgan HOOK’ni saqlaydi.
+- Vizual yo‘nalish, sakkiz rang palitrasi va oltita animatsiya rejimi qo‘shildi. Standartlar: Gibrid vizual va Aqlli avtomatik animatsiya.
+- Tanlangan sozlamalar 2D preview fon/typografika va 3D harakat tezligiga tatbiq qilinadi.
+- Yakuniy studiyada ibora, HOOK, tanlangan sozlamalar va umumiy vaqt ko‘rsatiladi; olti sahna va 5,2 soniyalik NEX outro bir timeline’da ko‘riladi.
+- Eski MI 0.11.1 sessiyasidagi avvalgi 05-bosqich (studio) yangi 07-bosqichga ko‘chiriladi. TA/FM/QF/PA kodlari o‘zgartirilmadi.
