@@ -158,3 +158,64 @@
 #reelBgCanvas,#recordBgCanvas{z-index:0;pointer-events:none;opacity:.55}
 #reel3D,#record3D{z-index:1;background:transparent}
 #reelCanvas,#recordCanvas{z-index:2;pointer-events:none;background:transparent}
+
+
+/* NEX UNIFIED MOBILE STUDIO UI — screenshot reference alignment */
+:root{
+  color-scheme:dark;
+  --bg:#071426;--panel:#102441;--line:#31577f;--muted:#a9bfd9;
+  --text:#edf7ff;--accent:#79d6ff;--accent-strong:#168cff;
+}
+html{background:#071426}
+body{background:radial-gradient(ellipse at 50% -18%,#173d68 0%,#0a1c34 44%,#061326 100%)!important;color:#edf7ff}
+.topbar{background:rgba(5,17,34,.96)!important;border-bottom:1px solid #294e77!important;box-shadow:0 8px 28px #0003}
+.brand,.brand span,.top-meta,.topbar-meta{color:#e7f5ff}
+.app-version,.top-meta b{border:1px solid #4778a8!important;border-radius:999px!important;color:#bfe8ff!important;background:#0b1c33}
+main,.shell{color:#edf7ff}
+.panel,.step-panel,.studio-card,.studio-controls.panel{
+  background:linear-gradient(150deg,rgba(19,45,77,.97),rgba(8,24,46,.98))!important;
+  border:1px solid #31577f!important;border-radius:22px!important;
+  box-shadow:0 18px 48px #0004,inset 0 1px #ffffff08!important;
+}
+.panel{padding:clamp(18px,3vw,30px)}
+.intro h1,.studio-heading h2,.section-head h2,.wizard-page h2{color:#f0f8ff}
+.eyebrow,.counter,.step,.hint,.section-copy{color:#a9c9e8}
+.progress-track,.timeline,.studio-timeline{background:#213d5d!important;border-radius:99px}
+.progress-fill,.studio-timeline span{background:linear-gradient(90deg,#a8eaff,#168cff)!important}
+.progress-steps span,.step{border-color:#31577f}
+.progress-steps span.current,.progress-steps span.done,.step.active{
+  background:linear-gradient(120deg,#bceeff,#168cff)!important;color:#06172b!important;border-color:#a9e5ff!important;
+}
+.category,.choice,.palette,.scene-chip,.timeline button{
+  background:linear-gradient(145deg,#102945,#091a30)!important;color:#eaf6ff!important;
+  border:1px solid #31577f!important;border-radius:13px!important;
+}
+.category.selected,.choice.selected,.palette.selected,.scene-chip.active,.timeline button.active{
+  background:linear-gradient(130deg,#1b5d9c,#147fd5)!important;border-color:#8bdcff!important;color:#fff!important;
+  box-shadow:0 0 0 1px #8bdcff22,inset 0 1px #ffffff22!important;
+}
+input:not([type=range]),select,textarea{
+  background:#07182d!important;color:#edf7ff!important;border:1px solid #31577f!important;border-radius:11px!important;
+}
+input:focus,select:focus,textarea:focus{border-color:#83d9ff!important;box-shadow:0 0 0 3px #168cff25!important;outline:none}
+.primary-btn,.btn.primary{
+  background:linear-gradient(110deg,#dff7ff 0%,#72ceff 43%,#168cff 100%)!important;
+  color:#06172b!important;border:1px solid #c9efff!important;border-radius:13px!important;
+  box-shadow:0 5px 22px #168cff38!important;min-height:48px;font-weight:850;
+}
+.secondary-btn,.btn.secondary{
+  background:linear-gradient(145deg,#102b4b,#091a30)!important;color:#eaf6ff!important;
+  border:1px solid #3d75a9!important;border-radius:13px!important;min-height:46px;
+}
+.scene-duration-control,.summary,.final-summary,.note,.profile-card{
+  background:linear-gradient(145deg,#112d50,#091a31)!important;border:1px solid #31577f!important;border-radius:16px!important;color:#edf7ff!important;
+}
+.scene-duration-control output,.duration-row output{color:#9fe4ff!important}
+.reel-frame,.preview{border:1px solid #5b9bd0!important;border-radius:18px!important;box-shadow:0 16px 44px #0006,0 0 24px #168cff20!important}
+.record-controls{background:#07182df2!important;border:1px solid #4778a8!important;border-radius:16px!important}
+.record-controls button{background:#12375d!important;border-color:#4778a8!important;border-radius:11px!important}
+@media(max-width:700px){
+  .panel,.step-panel,.studio-card,.studio-controls.panel{border-radius:20px!important}
+  .primary-btn,.secondary-btn,.btn{min-height:50px}
+  .wizard-actions,.actions{gap:9px}
+}
