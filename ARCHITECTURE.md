@@ -129,7 +129,103 @@ Fan sohasi tasnifdan mustaqil. Manba nomi, dalil/izoh va tekshiruv qaydi alohida
 
 ## 6. MI — Maxsus iboralar
 
-MI mustaqil sahifada ibora xarakteri, iboraning o‘zi, muallif/manba, mazmun, kontekst, Hook va yakuniy fikrni yig‘adi. To‘liq Reels sahna generatori va animatsiya boshqaruvlari hali ishlab chiqilmagan.
+### 6.1. Mahsulot maqsadi va modul chegarasi
+
+MI — aforizm, mualliflik iborasi, hayotiy fikr, falsafiy jumla va qisqa mazmunli ifodalarni tipografik hikoya asosida 9:16 Reels ko‘rinishiga aylantiradigan mustaqil studiya. MI postulat/aksiomalarni ilmiy-nazariy tizim sifatida tahlil qiladigan PA o‘rnini bosmaydi; MI markazida iboraning ifodasi, talqini va hissiy ta’siri turadi.
+
+- MI o‘zining HTML, CSS va JavaScript fayllariga ega; TA/FM/QF/PA kodidan runtime bog‘liqlik olmaydi.
+- TA va FM himoyalangan; ularga o‘zgartirish kiritilmaydi.
+- QF tarixiy/arxiv modulidir. MI uning faktga xos semantikasi yoki obyektlarini ishlatmaydi.
+- NEX outro vizual tamoyili mustaqil implementatsiya qilinadi; boshqa modulning kodini bevosita import qilish yoki o‘zgartirish mumkin emas.
+- Audio yozish, musiqa yaratish/tanlash va yakuniy audio-video montaj tashqi ilovalarda bajariladi.
+- Reels 1080×1920 (9:16) kompozitsiyada ko‘rsatiladi; foydalanuvchi telefon ekran yozuvini ishlatadi. Ichki MP4 eksporti arxitektura doirasiga kirmaydi.
+
+### 6.2. Foydalanuvchi oqimi — besh bosqich
+
+1. **IBORA MA’LUMOTLARI:** xarakter/kategoriya, iboraning aniq matni, muallif yoki manba, mazmuniy talqin va qo‘llanish konteksti. Muallif/manba noma’lum bo‘lishi mumkin; noma’lum qiymat uydirib to‘ldirilmaydi.
+2. **SSENARIY:** besh sahnali matn shakllanadi: HOOK → IBORA → MA’NO → KONTEKST → YAKUNIY FIKR. Dastlabki matn formadagi qiymatlardan tuziladi; foydalanuvchi har bir sahnani tahrirlashi mumkin.
+3. **BAYON OHANGI:** jiddiy, falsafiy, sodda, motivatsion, tahliliy yoki boshqa oldindan belgilangan ohanglardan biri tanlanadi. Ohang matn ritmi, shrift vazni va animatsiya tezligiga ta’sir qiladi, iboraning mazmunini o‘zboshimchalik bilan o‘zgartirmaydi.
+4. **AQLLI VIZUAL TAHLIL:** tizim ibora kategoriyasi, matn uzunligi, kalit so‘zlar, tinish belgilari va bayon ohangidan deterministik vizual profil tanlaydi. Tanlangan profil va uning sababi foydalanuvchiga ko‘rsatiladi. Bu bosqich internetga ulanmaydi va AI semantik tahlili deb taqdim etilmaydi.
+5. **NEX REELS STUDIO:** 9:16 jonli preview, besh sahna tanlagichi, sahna matnini tahrirlash, har bir sahna davomiyligini sozlash, ijro/pauza/qayta boshlash, ekran yozish rejimi va NEX outro.
+
+### 6.3. Aqlli avtomatik vizual profil
+
+Animatsiya turi foydalanuvchidan majburiy qo‘lda tanlatilmaydi. MI ichida tushunarli, tekshiriladigan qoidalar asosidagi profil tanlash mexanizmi ishlaydi.
+
+- **Kinetic Reveal:** qisqa, keskin va buyruq ohangidagi iboralar; so‘zlar ketma-ket ochiladi, masshtab va joylashuv urg‘usi ishlatiladi.
+- **Chrome / Liquid Metal:** kuch, vaqt, imkoniyat, iroda, o‘zgarish kabi mazmuniy signallar; xrom material, suyuq metall oqimi va 3D tipografik urg‘u.
+- **Editorial Composition:** falsafiy, mulohazali yoki uzun jumlalar; jurnal maketi, serif/sans kontrasti, tartibli satrlar va sokin kamera.
+- **Cinematic Light:** hissiy, motivatsion yoki savol shaklidagi matn; yorug‘lik nuri, chuqurlik, parallax va sekin reveal.
+- **Minimal Typography:** juda qisqa yoki bir necha so‘zli iboralar; ortiqcha dekorlarsiz yirik tipografika.
+
+Profil tanlash ustuvorligi: aniq kategoriya signali → mazmuniy kalit so‘zlar → matn uzunligi va punktuatsiya → neytral fallback. Bir nechta profil mos kelsa, oldindan belgilangan ustuvorlik va barqaror hash/seed asosida bittasi tanlanadi; bir xil kirish ma’lumoti qayta ochilganda bir xil profil chiqishi kerak. Foydalanuvchi umumiy vizual intensivlik va harakat tezligini sozlashi mumkin, ammo animatsiya profilini qo‘lda almashtirish asosiy oqimda bo‘lmaydi.
+
+### 6.4. Gibrid vizual til
+
+- **2D qatlam:** tipografika, satr kompozitsiyasi, yorug‘lik/gradient, editorial elementlar va NEX brend qatlamlari.
+- **3D qatlam:** xrom harflar, abstrakt metall shakllar, chuqurlik va kamera harakati. 3D dekor matnni bosib ketmasligi yoki asosiy iborani o‘qishni qiyinlashtirmasligi kerak.
+- **Fon:** qora-ko‘mir va chuqur grafit asos, kumush/xrom akslar; rangli aksent faqat ibora kayfiyatini kuchaytirsa ishlatiladi. Bir xil binafsha yoki ko‘k rang barcha kontentga majburan qo‘llanmaydi.
+- **Kompozitsiya:** asosiy ibora birinchi vizual ustuvorlikka ega; muallif/manba ikkilamchi, izoh esa uchinchi darajali qatlam.
+- **Harakat:** sahna o‘tishlari, matn reveal va kamera harakati bitta ritmga moslanadi; doimiy aylanish yoki takroriy effektlardan qochiladi.
+- **NEX outro:** asosiy besh sahnadan alohida yakuniy qatlam. Davomiyligi 5,2 soniya qilib belgilanadi; xrom/suyuq metall wipe, NEX logotipi, orbital urg‘u va tasdiqlangan brend shiori ishlatiladi.
+
+### 6.5. Sahna va vaqt modeli
+
+- Asosiy Reels beshta mustaqil sahnadan iborat; har bir sahna matni va davomiyligi alohida holatda saqlanadi.
+- Dastlabki davomiylik matn uzunligi va tanlangan bayon ohangidan hisoblanadi; foydalanuvchi har bir sahnani alohida o‘zgartira oladi.
+- Davomiylik uchun xavfsiz chegaralar belgilanadi; juda uzun matn bir kadrga tiqilmaydi, satrlarga bo‘linadi.
+- Umumiy vaqt = besh asosiy sahna davomiyligi yig‘indisi + 5,2 soniyalik NEX outro.
+- Timeline, preview, ekran yozish oynasi va vaqt indikatori bitta vaqt hisoblash funksiyasidan foydalanadi.
+- HOOK/01–05 kabi texnik yorliqlar studiya boshqaruvida ko‘rinadi, lekin yakuniy Reels kadriga chiqarilmaydi.
+
+### 6.6. Ma’lumot modeli va sessiya
+
+MI joriy sessiyasi quyidagi mantiqiy qismlardan tashkil topadi:
+
+- `phraseData`: category, phrase, author/source, meaning, context.
+- `script`: hook, phraseScene, meaningScene, contextScene, ending.
+- `presentation`: tone, audience (agar keyinchalik kiritilsa).
+- `visualProfile`: avtomatik tanlangan profil, tanlash sababi, intensity, motionSpeed, deterministicSeed.
+- `scenes[5]`: matn, davomiylik, tahrirlangan/tahrirlanmagan belgisi.
+- `studioState`: joriy sahifa, faol sahna, playback vaqti, variant seed.
+
+Sessiya faqat modulga xos `sessionStorage` kalitida vaqtincha saqlanadi. Sahifa yangilanganda forma, avtomatik profil, tahrirlangan sahna matnlari va davomiyliklar tiklanadi. «Yangi Reels» tasdiqlangandagina MI sessiyasi tozalanadi; bekor qilish hech narsani o‘zgartirmaydi. Doimiy server bazasi yoki foydalanuvchi akkauntiga bog‘langan saqlash qo‘shilmaydi. Saqlash hajmi cheklanganligi sababli katta rasm/audio fayllar sessiyaga joylanmaydi.
+
+### 6.7. Texnik qatlamlar va javobgarlik
+
+- `index.html`: besh bosqichli wizard, forma, studio boshqaruvi, 9:16 preview canvas qatlamlari va ekran yozish qobig‘i.
+- `style.css`: MI ga xos, mobil-first interfeys; 2D/3D preview qatlamlarining z-index va aspect-ratio qoidalari.
+- `app.js`: forma holati, validatsiya, ssenariy yig‘ish, qoidaviy vizual profil tanlash, sahna/timing modeli, sessiya tiklash va preview orkestratsiyasi.
+- 2D Canvas: matn, fon, gradient, yorug‘lik va editorial kompozitsiya.
+- Three.js/WebGL: shaffof fonli 3D metall obyektlar va kamera. WebGL ishlamasa, 2D tipografik fallback ishlashi kerak.
+- Render qatlamlari qat’iy tartibda: 2D fon → shaffof WebGL 3D → 2D tipografika/ma’lumot → NEX outro.
+- Tashqi kutubxona CDN orqali yuklansa, yuklanish xatosi foydalanuvchiga aniq ko‘rsatiladi; asosiy matn preview’si kutubxona yo‘qligida ham ishlaydi.
+
+### 6.8. Matn sifati, manba va etik chegaralar
+
+- Iboraning asl matni foydalanuvchi kiritgan shaklda saqlanadi; imlo yoki muallif nomi avtomatik ravishda taxmin bilan tuzatilmaydi.
+- Muallif noma’lum bo‘lsa, «Muallifi noma’lum» yoki «Manba ko‘rsatilmagan» deb ochiq ko‘rsatiladi; mashhur shaxsga asossiz nisbat berilmaydi.
+- Mazmuniy izoh iboraning talqini sifatida beriladi; u muallifning tasdiqlangan niyati sifatida ko‘rsatilmaydi.
+- Tizim foydalanuvchi kiritmagan tarixiy kontekst, iqtibos manbasi yoki faktni o‘zi to‘qib chiqarmaydi.
+- Avtomatik vizual tahlil faqat vizual tanlov mexanizmi; u iboraning tarixiy muallifligini, haqiqiyligini yoki ilmiy to‘g‘riligini tekshirmaydi.
+
+### 6.9. Qabul mezonlari
+
+MI birinchi to‘liq relizga tayyor deb hisoblanishi uchun:
+1. Besh bosqichli oqimdan boshidan oxirigacha o‘tish mumkin.
+2. Barcha besh sahna matni avtomatik tuziladi va alohida tahrirlanadi.
+3. Bir xil kirish ma’lumoti bir xil avtomatik vizual profilni beradi; profil sababi ko‘rsatiladi.
+4. 2D/3D qatlamlar matn o‘qilishini buzmaydi; WebGL ishlamasa 2D fallback mavjud.
+5. Har sahna davomiyligi, umumiy vaqt, pause/resume va restart bir-biriga mos ishlaydi.
+6. NEX outro besh asosiy sahnadan keyin bir marta ijro etiladi.
+7. 9:16 ekran yozish rejimi mobil qurilmada moslashadi; audio tashqi ilovada qoladi.
+8. Sahifa yangilanganda joriy sessiya tiklanadi; «Yangi Reels» faqat tasdiqdan keyin tozalaydi.
+9. MI o‘zgarishlari TA/FM/QF/PA fayllariga ta’sir qilmaydi.
+10. Android mobil brauzer va desktop brauzerda real runtime sinovidan o‘tadi.
+
+### 6.10. Hozirgi holat
+
+MI v0.10.1 — ibora ma’lumotlari formasi va sessiya tiklash mavjud bo‘lgan boshlang‘ich holat. Yuqoridagi bandlar keyingi ishlab chiqish uchun tasdiqlangan arxitektura mezonlari hisoblanadi; bu funksiyalar hali amalda ishlab chiqilgan yoki real qurilmada sinovdan o‘tgan deb hisoblanmaydi.
 
 ## 7. Versiyalash
 
