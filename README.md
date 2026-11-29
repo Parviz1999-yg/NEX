@@ -22,7 +22,7 @@ NEX to‘rtta asosiy moduldan tashkil topadi. Har bir modul o‘z interfeysi, is
 | **TA** | Tavsiya akkaunt | **0.10.4 — ANKETA MAYDONLARI TOZALANGAN** |
 | **FM** | Foydali manba | **0.9.9 — QIDIRUV YO‘RIQNOMASI SAQLANGAN** |
 | **PA** | Postulat va aksioma | **0.1.0 — BIRINCHI MUSTAQIL VERSIYA** |
-| **MI** | Maxsus iboralar | **0.10.0 — MUSTAQIL MODUL, REELS RENDERI KUTILMOQDA** |
+| **MI** | Maxsus iboralar | **0.11.0 — OLTI SAHNALI REELS STUDIYASI** |
 
 ## 1. TA — Tavsiya akkaunt: himoyalangan etalon
 
@@ -121,7 +121,7 @@ PA — falsafiy tamoyillar, ilmiy aksiomalar, postulatlar va ularning amaliy qo�
 
 ## 6. MI — Maxsus iboralar
 
-MI alohida modul sifatida ishlab chiqiladi. Unda ham TA dan olingan axborot yig‘ish, qayta ishlash va interfeys tamoyillari qo‘llanadi. Iboralarni tanlash, izohlash va Reels matniga aylantirish jarayoni MI doirasida boshqariladi.
+MI v0.11.0 — olti sahnali tipografik Reels studiyasi. Muallif profili, avtomatik vizual profil, 9:16 jonli preview, sahna timeline’i va 5,2 soniyalik NEX outro mavjud. Three.js ishlamasa, 2D preview fallback ishlaydi. Audio tashqi ilovada, yozuv telefon ekran yozuvi orqali olinadi; ichki MP4 eksporti yo‘q. Real Android/desktop sinovi hali bajarilishi kerak.
 
 ## 7. Texnik tuzilma
 
@@ -1250,3 +1250,8 @@ Suhbatdagi buyruqlar quyidagicha talqin qilinadi:
 - Kalit iboralar normalizatsiyasi va sinonimlar orqali mavzuga mos model aniqlanadi. Bu deterministik qoidalar; AI tomonidan faktni tekshirish emas.
 - Telefonning native ekran yozuvi saqlanadi; ichki MP4 eksporti va audio/musiqa montaji qo‘shilmadi.
 - QF 0.16.0 o‘zgarishlari faqat QF fayllariga tegishli. TA va FM manba fayllari o‘zgartirilmadi.
+
+
+### 2026-11-29 — MI v0.11.0: birinchi to‘liq Reels studiyasi
+
+MI mustaqil ravishda besh bosqichli ish oqimi, muallif profili va olti sahnali ssenariy bilan yangilandi. Jonli 9:16 preview, qoidaviy avtomatik vizual profil, 2D Canvas tipografika, Three.js/WebGL dekor, sahna timeline’i, vaqt boshqaruvi va NEX outro qo‘shildi. Sessiya vaqtinchalik saqlanadi; «Yangi Reels» tasdiq bilan ishlaydi. O‘zgarishlar faqat MI fayllariga hamda loyiha hujjatlari/versiyalariga tegishli. TA va FM kodlari o‘zgartirilmadi. Real qurilma sinovi hali bajarilmagan.
