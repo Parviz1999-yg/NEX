@@ -1,3 +1,9 @@
+## 0.14.0 — Unified mobile interface
+
+- Yagona mobil interfeys: to‘q ko‘k gradient, moviy konturlar, yumaloq panellar, bir xil tugma va maydon uslubi. MI mazmuniy funksiyalari va alohida 3D preview saqlandi.
+- Existing studio workflows and content fields were not intentionally changed.
+- Visual validation on a physical Android device is still pending.
+
 # MI — Maxsus iboralar o‘zgarishlar tarixi
 
 ## [0.11.1] — 2026-11-29
