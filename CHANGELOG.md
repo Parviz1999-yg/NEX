@@ -1,3 +1,8 @@
+## [0.10.1] — 2026-11-29
+
+- TA, FM, QF va PA Reels studiyalarida yagona sessiya tiklash va tasdiqlangan «Yangi Reels» tozalash qoidasi joriy qilindi.
+- Har bir modul mustaqil sessiya kalitidan foydalanadi; doimiy server bazasi qo‘shilmadi.
+
 ## PA 0.2.6 — Liquid Chrome material ranglari va soddalashtirilgan oqim (2026-11-27)
 
 - Rang tanlash bosqichi olib tashlandi; foydalanuvchi endi palitra tanlamaydi.
