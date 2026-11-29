@@ -1,6 +1,6 @@
 # NEX — Arxitektura va modul chegaralari
 
-**Versiya:** 0.10.1
+**Versiya:** 0.10.2
 **QF moduli:** 0.16.5  
 **Holat:** mustaqil studiyalarga ajratishning birinchi arxitektura relizi.
 
@@ -263,3 +263,29 @@ MI v0.10.1 — ibora ma’lumotlari formasi va sessiya tiklash mavjud bo‘lgan 
 ## PA — Postulat va aksioma (0.1.0)
 
 PA mustaqil modul bo‘lib, QF’ning yetti bosqichli Reels Studio mexanizmi va NEX outro qatlamini qayta ishlatadi. Mazmun modeli fakt tekshiruvidan tamoyil/aksioma turi, bilim sohasi, nazariy asos, qo‘llanish doirasi va cheklovga o‘zgartirilgan. Besh sahna: HOOK, TAMOYIL, MA’NO, QO‘LLANISH, CHEGARA VA XULOSA. 3D sahnalar abstrakt geometrik va mantiqiy kompozitsiyalardan foydalanadi; QF’ning faktga xos obyektlari PA ichida chaqirilmaydi.
+
+
+### 6.11 MI v0.11.0 — birinchi to‘liq tipografik Reels studiyasi (2026-11-29)
+
+Ushbu band 6.2–6.10 dagi dastlabki besh sahnali konsepsiyani amalga oshirish uchun yangilaydi. MI endi olti asosiy sahnadan foydalanadi:
+
+1. HOOK
+2. IBORA
+3. MUALLIF
+4. MA’NO
+5. KONTEKST
+6. YAKUN
+
+**Muallif ma’lumotlari:** to‘liq ism, yashagan yillari, faoliyat sohasi, mamlakat/davr, qisqa tarjimayi hol, mashhur asarlar va ibora muallifligining tasdiqlanish holati. Muallif noma’lum yoki nisbat tekshirilmagan bo‘lsa, bu holat videoda ochiq aytiladi; tizim muallifni taxmin bilan to‘ldirmaydi.
+
+**Ishchi oqim:** besh bosqichli mustaqil wizard: 1) ibora va muallif ma’lumotlari, 2) olti sahnali tahrirlanadigan ssenariy, 3) bayon ohangi va auditoriya, 4) qoidaviy avtomatik vizual profil, 5) NEX Reels Studio.
+
+**Render:** 9:16 preview ichida 2D Canvas fon va tipografika qatlamlari, shaffof Three.js/WebGL metall dekor qatlami mavjud. Three.js CDN yuklanmasa, 2D preview ishlashda davom etadi. 1080×1920 kompozitsiya telefon ekran yozuvi uchun mo‘ljallangan; ichki MP4 eksporti yo‘q.
+
+**Avtomatik vizual profil:** Kinetic Reveal, Chrome/Liquid Metal, Editorial Composition, Cinematic Light va Minimal Typography profillari kategoriya, ibora matni, kalit so‘zlar va uzunlikka asoslangan deterministik qoidalar bilan tanlanadi. Profil sababi interfeysda ko‘rsatiladi. Bu AI semantik tahlili yoki iqtibos muallifligini tekshirish xizmati emas.
+
+**Studio boshqaruvi:** olti sahna timeline’i, har bir sahna matni va davomiyligini tahrirlash, ijro/pauza/qayta boshlash, umumiy vaqt indikatori va 5,2 soniyalik alohida NEX outro. Audio tashqi ilovada qo‘shiladi.
+
+**Sessiya:** forma, sahnalar, profil va bosqich `sessionStorage` da modulga xos kalit bilan vaqtincha tiklanadi. «Yangi Reels» faqat tasdiqdan keyin MI sessiyasini tozalaydi.
+
+**Cheklov:** mualliflik holati foydalanuvchi kiritgan qiymat sifatida ko‘rsatiladi; MI internetdan manba qidirmaydi va iqtibosning tarixiy haqiqiyligini mustaqil tekshirmaydi. Real Android/desktop brauzer va WebGL sinovi hali bajarilishi kerak.
