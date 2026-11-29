@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#101116"><title>NEX — MI / Maxsus iboralar</title>
-<link rel="stylesheet" href="style.css?v=0.11.0">
+<link rel="stylesheet" href="style.css?v=0.11.1">
 </head>
 <body>
-<header class="topbar"><a class="brand" href="../">NEX <span>/ MI — MAXSUS IBORALAR</span></a><div class="top-meta"><span class="live-dot"></span><span>MI STUDIO</span><b>v0.11.0</b></div></header>
+<header class="topbar"><a class="brand" href="../">NEX <span>/ MI — MAXSUS IBORALAR</span></a><div class="top-meta"><span class="live-dot"></span><span>MI STUDIO</span><b>v0.11.1</b></div></header>
 <main class="shell">
 <a class="back" href="../">← NEX bosh sahifa</a>
-<section class="intro"><div class="eyebrow">TYPOGRAPHIC STORY LAB · 04</div><h1>So‘zni tanlang.<br><em>Ma’nosini oching.</em></h1><p>Iborani, uning muallifini va g‘oyasini yagona vizual hikoyaga aylantiring.</p></section>
+<section class="intro"><div class="eyebrow">TYPOGRAPHIC STORY LAB · 04</div><h1>So‘zni tanlang.<br><em>Ma’nosini oching.</em></h1><p>Iboraning o‘zini markazga qo‘ying. Uning ma’nosini qisqa va ta’sirli vizual hikoyaga aylantiring.</p></section>
 <nav class="steps" aria-label="Ish bosqichlari">
 <button class="step active" data-step="0"><i>01</i><span>IBORA</span></button><button class="step" data-step="1"><i>02</i><span>SSENARIY</span></button><button class="step" data-step="2"><i>03</i><span>OHANG</span></button><button class="step" data-step="3"><i>04</i><span>VIZUAL</span></button><button class="step" data-step="4"><i>05</i><span>STUDIO</span></button>
 </nav>
@@ -19,13 +19,9 @@
 <div class="section-head"><div><div class="eyebrow">01 / SOURCE MATERIAL</div><h2>Ibora ma’lumotlari</h2></div><span class="counter">01 — 05</span></div>
 <label for="category">Iboraning xarakteri</label><select id="category"><option value="">Tanlang</option><option>Falsafiy</option><option>Motivatsion</option><option>Hayotiy</option><option>Ilmiy</option><option>Tarixiy</option><option>Mualliflik</option></select>
 <label for="phrase">Asosiy ibora <small>220 belgigacha</small></label><textarea id="phrase" maxlength="220" rows="3" placeholder="Iborani asl shaklida kiriting..."></textarea>
-<div class="subhead"><span>MUALLIF HAQIDA</span><span class="line"></span></div>
-<label for="author">Muallifning to‘liq ismi</label><input id="author" placeholder="Masalan: Alisher Navoiy">
-<div class="two"><div><label for="authorYears">Yashagan yillari</label><input id="authorYears" placeholder="1441–1501"></div><div><label for="authorRole">Kasbi / faoliyati</label><input id="authorRole" placeholder="Shoir, mutafakkir"></div></div>
-<label for="authorCountry">Mamlakat yoki davr</label><input id="authorCountry" placeholder="Mavjud bo‘lsa kiriting">
-<label for="authorBio">Qisqacha tarjimayi holi</label><textarea id="authorBio" rows="3" placeholder="Muallif kim bo‘lgan? Uning ijodiy yoki ilmiy faoliyati nimasi bilan muhim?"></textarea>
-<label for="authorWorks">Mashhur asarlari / ishlari</label><input id="authorWorks" placeholder="Asarlar yoki muhim ishlari">
-<label for="attribution">Iboraning muallifga tegishliligi</label><select id="attribution"><option value="verified">Manbada tasdiqlangan</option><option value="attributed">Muallifga nisbat beriladi, tekshirilmagan</option><option value="unknown">Muallifi noma’lum</option><option value="user">Foydalanuvchi muallifligi</option></select>
+<div class="subhead"><span>MUALLIF (IXTIYORIY)</span><span class="line"></span></div>
+<label for="author">Muallif ismi <small>qisqa ko‘rinishda</small></label><input id="author" placeholder="Masalan: Alisher Navoiy">
+<div class="two"><div><label for="authorYears">Yashagan yillari <small>ixtiyoriy</small></label><input id="authorYears" placeholder="1441–1501"></div><div><label for="attribution">Mualliflik holati</label><select id="attribution"><option value="unknown">Noma’lum / ko‘rsatilmagan</option><option value="verified">Tasdiqlangan</option><option value="attributed">Nisbat beriladi, tekshirilmagan</option><option value="user">O‘zim yozganman</option></select></div></div>
 <div class="subhead"><span>IBORA TALQINI</span><span class="line"></span></div>
 <label for="meaning">Mazmuni va talqini</label><textarea id="meaning" rows="3" placeholder="Iboraning asosiy g‘oyasi va mazmuni..."></textarea>
 <label for="context">Tarixiy yoki hayotiy kontekst</label><textarea id="context" rows="3" placeholder="Qayerda, qachon yoki qanday vaziyatda ishlatilgan?"></textarea>
@@ -71,5 +67,5 @@
 </section>
 <footer class="footer"><span>NEX — Fikr va imkoniyatlar makoni.</span><span>MI · MAXSUS IBORALAR</span></footer>
 </main>
-<script type="module" src="app.js?v=0.11.0"></script>
+<script type="module" src="app.js?v=0.11.1"></script>
 </body></html>
