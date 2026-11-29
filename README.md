@@ -1260,3 +1260,7 @@ MI mustaqil ravishda besh bosqichli ish oqimi, muallif profili va olti sahnali s
 ### 2026-11-29 — MI v0.12.0: studiya sozlamalari va yakuniy bosqich
 
 MI avvalgi studiyalar tartibiga mos yetti bosqichga ajratildi. HOOK endi avtomatik yozilmaydi: foydalanuvchi uni majburiy kiritadi, ssenariyni qayta yig‘ish ham uni o‘zgartirmaydi. Vizual yo‘nalish, rang palitrasi va animatsiya boshqaruvi qo‘shildi; Gibrid va Aqlli avtomatik standart holat. Yakuniy Studio tanlangan sozlamalar xulosasi, olti sahnali timeline, vaqt boshqaruvi va NEX outro bilan yakunlandi. O‘zgarish faqat MI hamda tegishli loyiha hujjatlari/versiyalariga tegishli; TA/FM/QF/PA kodlari o‘zgartirilmadi.
+
+
+### Yagona vizual standart
+TA mobil studiyasi ko‘rinishi barcha studiyalar uchun asosiy dizayn namunasi hisoblanadi. Umumiy interfeys `assets/css/studio-theme.css` orqali boshqariladi; har bir modul o‘z funksional bosqichlari va mazmunini mustaqil saqlaydi.
