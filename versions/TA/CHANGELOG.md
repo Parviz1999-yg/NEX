@@ -40,3 +40,9 @@
 - TA mobil studiyasi skrinshotidagi to‘q ko‘k fon, moviy kontur, yumaloq panellar va yorqin gradient boshqaruv elementlari umumiy dizayn standarti sifatida ulandi.
 - Umumiy tema alohida `assets/css/studio-theme.css` faylidan yuklanadi; modulning bosqichlari, matnlari va funksional mantiqi o‘zgartirilmadi.
 - Mobil ekranlarda boshqaruv elementlari, panellar va tugmalar uchun yagona o‘lcham hamda kontrast qoidalari qo‘llandi.
+
+
+## 0.10.6 — Yagona NEX vizual standarti
+- TA mobil studiyasi skrinshotidagi to‘q ko‘k fon, moviy kontur, yumaloq panellar va yorqin gradient boshqaruv elementlari umumiy dizayn standarti sifatida ajratildi.
+- Barcha studiyalar endi `assets/css/studio-theme.css` umumiy mavzu faylidan foydalanadi.
+- TA bosqichlari va studiya funksiyalari o‘zgartirilmadi.
