@@ -46,7 +46,7 @@
 ## 4. FM chegarasi
 
 - Mavjud foydali-manba/ moduli joyida qoldirilgan va himoyalangan.
-- FM fayllariga QF ishlari davomida o‘zgartirish kiritilmaydi.
+- FM fayllariga boshqa modullar ustidagi ishlar davomida o‘zgartirish kiritilmaydi.
 
 ## 5. PA — Postulat va aksioma
 
