@@ -319,3 +319,7 @@ Aqlli avtomatik animatsiya tanlangan vizual profilga qarab reveal va 3D aylanish
 - Outro Three.js qatlamida xrom materialli egri tubular lentalar va metall knot geometriyasi oqim kompozitsiyasini hosil qiladi; NEX yozuvi oqim ustida paydo bo‘ladi.
 - Asosiy sahna markaziy 3D obyekti deterministik vizual profil va ibora hash qiymatiga qarab tanlanadi. Bu presetlar asosidagi farqlash; generativ AI emas.
 - MI o‘z CSS/JS/HTML chegarasida qoladi. TA va FM etalon fayllariga o‘zgartirish kiritilmaydi.
+
+
+## Yagona studiya vizual qatlami
+Barcha studiyalar (TA, FM, PA, MI, QF) `assets/css/studio-theme.css` umumiy qatlamidan foydalanadi. Modulning o‘z CSS fayli komponentlar va maxsus joylashuvni boshqaradi; umumiy qatlam esa ranglar, yuqori panel, kartalar, formalar, tugmalar, bosqich indikatorlari va mobil o‘lchamlarni bir xilda ushlab turadi. Umumiy tema funksional JavaScript yoki bosqichlar ketma-ketligini o‘zgartirmasligi kerak.
