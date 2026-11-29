@@ -1,3 +1,8 @@
+## 2026-11-29 — MI 0.14.1 cache fix
+
+- MI sahifasidagi CSS/JS cache-busting versiyalari 0.14.1 ga birxillashtirildi; JavaScript uchun qolib ketgan 0.13.0 havolasi tuzatildi.
+- Android/WebGL real qurilma sinovi hali bajarilmagan.
+
 ## 2026-11-29 — FM / PA / MI unified mobile interface
 
 - FM updated to v0.10.1, PA to v0.2.9, and MI to v0.14.0.
