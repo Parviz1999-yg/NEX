@@ -30,6 +30,15 @@
 4. Modullararo o‘tish URL navigatsiyasi orqali bajariladi.
 5. TA va FM himoyalangan. Ularning ichki funksiyalari, dizayni va ish oqimiga alohida ruxsatsiz tegilmaydi.
 
+
+## 2.1 Reels sessiyasi va yangi Reels qoidasi
+
+- Barcha amaldagi Reels studiyalarida joriy ish faqat shu brauzer sahifasi sessiyasi doirasida `sessionStorage` orqali vaqtincha tiklanadi; server yoki doimiy loyiha bazasi yaratilmaydi.
+- Sahifa yangilansa, joriy Reelsning forma qiymatlari, sahna matnlari, davomiyligi va vizual sozlamalari tiklanadi.
+- Joriy ish faqat foydalanuvchi «Yangi Reels» amalini tasdiqlaganda tozalanadi. Bekor qilinsa, joriy ish saqlanib qoladi.
+- Yangi Reels oldingi mavzu, ssenariy yoki sahna ma’lumotlariga avtomatik bog‘lanmaydi.
+- Har bir modul o‘zining alohida sessiya kalitidan foydalanadi; bir moduldagi yangi Reels boshqa modul ma’lumotlariga ta’sir qilmaydi.
+
 ## 3. TA chegarasi
 
 - TA alohida tavsiya-akkaunt/ manzilida ishlaydi.
