@@ -71,3 +71,10 @@
 - TA mobil studiyasi skrinshotidagi to‘q ko‘k fon, moviy kontur, yumaloq panellar va yorqin gradient boshqaruv elementlari umumiy dizayn standarti sifatida ulandi.
 - Umumiy tema `assets/css/studio-theme.css` faylidan yuklanadi; modul bosqichlari, matnlari va funksional mantiqi saqlandi.
 - Mobil ekranlarda panellar, boshqaruv elementlari va tugmalar uchun bir xil kontrast va o‘lcham qoidalari qo‘llandi.
+
+
+## 0.14.4 — Yakuniy studiya qayta qurildi
+- Yakuniy sahifa TA ish oqimiga mos boshqaruv-paneli, sahna tanlash, davomiylik, kreativ variant va 9:16 preview tartibida qayta tuzildi.
+- Sahna tanlash tugmalari endi tanlangan sahnaning vaqt nuqtasiga haqiqatan o‘tadi; outro tugmasi yakuniy 5,2 soniyaga o‘tkazadi.
+- Android ekran yozuvi uchun alohida to‘liq ekran rejimi qo‘shildi; video eksporti va audio yozuvi qo‘shilmadi.
+- JavaScript kesh versiyasi HTML bilan birxillashtirildi.
