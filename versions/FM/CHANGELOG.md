@@ -1,3 +1,9 @@
+## 0.10.1 — Unified mobile interface
+
+- Yagona mobil interfeys: to‘q ko‘k gradient, moviy konturlar, yumaloq panellar, bir xil tugma va maydon uslubi. FM mazmuniy funksiyalari saqlandi.
+- Existing studio workflows and content fields were not intentionally changed.
+- Visual validation on a physical Android device is still pending.
+
 ## [0.10.0] — 2026-11-29
 
 - FM formasi, manba rasmi, ssenariy, sahna matnlari, davomiylik va vizual sozlamalar sahifa yangilanganda sessiya doirasida tiklanadi.
