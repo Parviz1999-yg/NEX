@@ -1,3 +1,9 @@
+## [0.2.8] — 2026-11-29
+
+- PA sessiya tiklashi joriy sahifa, tanlangan sahna va kreativ variant indeksini ham qamrab oladi.
+- «Yangi Reels» tasdiqlangandagina joriy ishni tozalaydi; sahifa yangilanganda esa sessiya ichidagi ish tiklanadi.
+- Studio sahifasiga qaytilganda 3D ko‘rinish qayta ishga tushiriladi.
+
 ## [0.2.5] — 2026-11-27
 
 - Fan sohasi olib tashlanganidan keyin qolgan iqtisodiyotga xos eski shartli tarmoq tozalandi; 3D generator endi aniqlanmagan fan o‘zgaruvchisiga murojaat qilmaydi.
