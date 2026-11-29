@@ -1,3 +1,11 @@
+## 2026-11-29 — FM / PA / MI unified mobile interface
+
+- FM updated to v0.10.1, PA to v0.2.9, and MI to v0.14.0.
+- Applied one shared NEX dark-navy and electric-blue interface skin across the three studios, including rounded panels, inputs, choice cards, timelines, and primary/secondary controls.
+- Updated cache-busted stylesheet references and browser theme colors.
+- Existing studio content and workflows were retained; no TA files were changed.
+- Physical Android and WebGL visual testing remains pending.
+
 ## MI 0.13.0 — yakuniy studio va liquid-metal outro (2026-11-29)
 
 - MI yakuniy sahifasi TA/FM studiyalariga mos boshqaruv + preview joylashuviga o‘tkazildi.
