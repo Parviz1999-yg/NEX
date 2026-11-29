@@ -163,21 +163,21 @@ Har bir darajada SemVer (MAJOR.MINOR.PATCH) ishlatiladi:
 - TA va FM himoyalangan: ularning amaldagi HTML/CSS/JS fayllari va interfeys versiya belgilariga aniq ruxsatsiz tegilmaydi. Versiya metama’lumotlari `versions/` tashqi papkasida yuritiladi.
 
 Asosiy qoida: bitta NEX umumiy versiyasi + to‘rtta mustaqil studiya versiyasi. Birining yangilanishi boshqalarining versiyasini o‘zgartirmaydi.
-## 12. NEX musiqa kutubxonasi — Stable Audio promptlari
+## 12. NEX musiqa kutubxonasi — QF davridagi tarixiy reja
 
-**Maqsad:** TA, FM, QF va MI videolari uchun jiddiy, professional, har bir bo‘limning mazmuniga mos original instrumental musiqalar yaratish. Asosiy treklar Stable Audio’da bevosita audio formatida yaratiladi; video/MP4 generatsiyasi talab qilinmaydi. Stable Audio interfeysida asosiy promptlar uchun `FULL MIX` va `0:30` davomiyligi tanlanadi. NEX Reels montajida kerakli 8 soniyalik parcha tashqi video/audio montaj ilovasida kesib olinadi.
+**Tarixiy holat:** quyidagi musiqa promptlari TA, FM, QF va MI bo‘lgan avvalgi to‘rtta modul tarkibi uchun rejalashtirilgan. QF PA bilan almashtirilgani sababli QF promptlari PA uchun avtomatik ravishda mos deb hisoblanmaydi; PA uchun alohida musiqa yo‘nalishi tasdiqlanmaguncha ushbu jadval tarixiy reja sifatida saqlanadi. Asosiy treklar Stable Audio’da bevosita audio formatida yaratiladi; video/MP4 generatsiyasi talab qilinmaydi. Stable Audio interfeysida asosiy promptlar uchun `FULL MIX` va `0:30` davomiyligi tanlanadi. NEX Reels montajida kerakli 8 soniyalik parcha tashqi video/audio montaj ilovasida kesib olinadi.
 
 ### 12.1. Qat’iy ish qoidalari
 
 - Asosiy kutubxona: **48 ta musiqa prompti** (4 bo‘lim × 4 uslub × 3 variant) va barcha bo‘limlarda ishlatiladigan **1 ta yagona NEX brend outro prompti**. Jami: **49 ta prompt**.
 - Har bir generatsiya alohida prompt bilan bajariladi. Promptdagi janr, BPM, kayfiyat, cholg‘ular va kompozitsiya talablari o‘zboshimchalik bilan almashtirilmaydi.
-- NEX brend outro musiqasi 48 ta asosiy trekdan alohida yaratilgan va foydalanuvchi tomonidan qabul qilingan. U TA, FM, QF hamda MI videolarining barchasida aynan bir xil audio sifatida ishlatiladi. **NEX-OUTRO-01 qayta generatsiya qilinmaydi**, faqat foydalanuvchi alohida buyruq bersa bundan mustasno.
+- NEX brend outro musiqasi 48 ta asosiy trekdan alohida yaratilgan va foydalanuvchi tomonidan qabul qilingan. U barcha faol studiyalarda — TA, FM, PA va MI’da aynan bir xil audio sifatida ishlatiladi. **NEX-OUTRO-01 qayta generatsiya qilinmaydi**, faqat foydalanuvchi alohida buyruq bersa bundan mustasno.
 - Stable Audio’ning asosiy promptlar uchun tanlanadigan eng qisqa standart uzunligi `0:30` bo‘lgani sababli har bir asosiy trek 30 soniyalik audio sifatida yaratiladi. Reels montajida kerakli 8 soniyalik qism kesib olinadi; bu 8 soniyalik limit Stable Audio generatsiyasiga emas, montajdagi foydalaniladigan parchaga tegishli.
 - Asosiy treklar uchun **FULL MIX** rejimi ishlatiladi. **MULTI-TRACK** tanlanmaydi: u ko‘proq kredit sarflashi va promptdan tashqari qo‘shimcha aranjirovka qarorlarini kiritishi mumkin.
 - Audio faqat instrumental bo‘lishi kerak: ovoz, qo‘shiq, gap, lyrics, humming, choir, sound effects, atrof-muhit shovqini va tasodifiy tovushlar taqiqlanadi.
 - Stable Audio’da video yaratilmaydi. Promptlar audio generatsiyasiga mo‘ljallangan; vizual fon, logo, animatsiya va kamera talablari asosiy trek promptlaridan olib tashlangan.
 - Har bir prompt ichida janr, BPM, kayfiyat, cholg‘ular, kompozitsiya va A/B/C farqi aniq ko‘rsatiladi. BPM model tomonidan har doim mutlaq aniqlikda bajarilishi kafolatlanmaydi; natija tinglab tekshiriladi.
-- Promptlar oyma-oy, har oyda barcha to‘rtta bo‘lim qatnashadigan tartibda bajariladi: oyiga 3 ta TA + 3 ta FM + 3 ta QF + 3 ta MI = **12 ta trek**.
+- Eski QF jadvali amaldagi ishlab chiqarish navbati emas. PA uchun alohida promptlar tasdiqlanmaguncha oyma-oy reja qayta belgilanmaydi.
 - Har bir generatsiya alohida prompt bilan bajariladi. Bir vaqtda faqat bitta prompt faol bo‘ladi.
 - Foydalanuvchi **«Qabul qilindi»** desa, faqat faol prompt holati **TUGALLANDI** ga o‘tkaziladi. Shundan keyingina navbatdagi prompt ochiladi.
 - Foydalanuvchi **«Keyingi»** desa, eng birinchi TAYYOR prompt ko‘rsatiladi. Agar faol prompt hali qabul qilinmagan bo‘lsa, uni tashlab o‘tmasdan avval shu prompt holati aniqlashtiriladi.
@@ -205,7 +205,7 @@ Asosiy qoida: bitta NEX umumiy versiyasi + to‘rtta mustaqil studiya versiyasi.
 - Navbatdagi prompt: **TA-01-C**
 - Brend outro: **alohida, umumiy va barcha bo‘limlarda bir xil**
 
-| Oy | TA — Tavsiya akkaunt | FM — Foydali manba | QF — Qiziqarli fakt | MI — Maxsus iboralar | Jami |
+| Oy | TA — Tavsiya akkaunt | FM — Foydali manba | QF — eski modul (arxiv) | MI — Maxsus iboralar | Jami |
 |---|---|---|---|---|---:|
 | 1-oy | TA-01-A/B/C | FM-01-A/B/C | QF-01-A/B/C | MI-01-A/B/C | **12** |
 | 2-oy | TA-02-A/B/C | FM-02-A/B/C | QF-02-A/B/C | MI-02-A/B/C | **12** |
@@ -213,7 +213,7 @@ Asosiy qoida: bitta NEX umumiy versiyasi + to‘rtta mustaqil studiya versiyasi.
 | 4-oy | TA-04-A/B/C | FM-04-A/B/C | QF-04-A/B/C | MI-04-A/B/C | **12** |
 | **Jami** | **12** | **12** | **12** | **12** | **48** |
 
-**Bajarish tartibi:** har oy avval TA, keyin FM, QF va MI promptlari bajariladi. Har bir studiya ichida A → B → C ketma-ketligi saqlanadi. Shu tartib 48 ta prompt jadvali va quyidagi prompt matnlarida ham qo‘llanadi.
+**Tarixiy bajarish tartibi:** ushbu jadval QF faol bo‘lgan davr uchun tuzilgan. QF promptlari PA ishlariga ko‘chirilmagan va yangi PA promptlari sifatida ishlatilmasligi kerak.
 
 **Bepul tarif bo‘yicha reja:** Stable Audio’ning hozirgi rasmiy ma’lumotida Free tarifida oyiga 50 kredit, FULL MIX generatsiyasi esa 4 kredit deb ko‘rsatilgan. 12 ta trek × 4 kredit = 48 kredit; demak, reja bitta oy uchun nazariy jihatdan sig‘adi va 2 kredit zaxira qoladi. Qayta generatsiya qo‘shimcha kredit talab qilishi mumkin. Tarif va kredit narxlari o‘zgarishi mumkinligi sababli har oy boshlanishida rasmiy tarif sahifasida qayta tekshiriladi.
 
@@ -1112,7 +1112,7 @@ STABLE AUDIO OUTPUT: Generate audio only, not video. Use FULL MIX to create one 
 **Holat:** TUGALLANDI  
 **Davomiylik:** aniq 5,2 soniya  
 **Shior:** “NEX — Fikr va imkoniyatlar makoni.”  
-**Qo‘llanishi:** TA, FM, QF va MI videolarining barchasida aynan shu bitta audio ishlatiladi.
+**Qo‘llanishi:** barcha faol studiyalar — TA, FM, PA va MI videolarida aynan shu bitta audio ishlatiladi.
 **Qabul holati:** Foydalanuvchi 2026-11-22 kuni «Qabul qilindi» deb tasdiqladi. Outro yakuniy variant sifatida qabul qilindi.
 
 **Oldingi urinish natijasi:** Gemini 59 soniyalik musiqa yaratdi; bu 5,2 soniyalik sonic logo talabiga mos emas. Shu sababli eski prompt almashtirildi. Yangi promptda inson ovozida NEX nomi aytilishi va oxirgi X tovushining shishasimon jarangga sirg‘alib o‘tishi asosiy talab hisoblanadi.
@@ -1155,7 +1155,7 @@ STRICT CONTENT RULES:
 VIDEO OUTPUT:
 Generate an MP4 with a completely static matte dark-charcoal background, solely as a carrier for this audio. No text, no subtitles, no logo, no people, no objects, no visualizer, no animation, no camera movement and no scene changes. Audio is the only priority.
 
-This is the ONE permanent NEX sonic brand signature, used identically for TA, FM, QF and MI. Create only this single version. Do not improvise, add sections, or change the spoken brand name.
+This is the ONE permanent NEX sonic brand signature, used identically for TA, FM, PA and MI. Create only this single version. Do not improvise, add sections, or change the spoken brand name.
 ```
 
 **Qabul qilish mezoni:** audio 5,2 soniyadan oshmasligi; inson ovozi “NEX”ni bir marta aniq aytishi; “NE” kuchli va portlovchi boshlanishi; yakuniy “X” shishasimon, sirg‘aluvchi jarangga aylanishi; jarang 5,2 soniyada tabiiy tugashi; qo‘shimcha so‘z yoki fon musiqasi bo‘lmasligi. Foydalanuvchi «Qabul qilindi» demaguncha holat QAYTA ISHLASH/JARAYONDA bo‘lib qoladi.
@@ -1177,7 +1177,7 @@ Suhbatdagi buyruqlar quyidagicha talqin qilinadi:
 
 ### 13.1. Bosh sahifa va marshrutlar
 - Ildizdagi `index.html` faqat NEX dashboard vazifasini bajaradi; u mazmun kiritish yoki umumiy ssenariy oqimini boshqarmaydi.
-- Mustaqil modullar: `/tavsiya-akkaunt/`, `/foydali-manba/`, `/qiziqarli-fakt/`, `/maxsus-iboralar/`.
+- Faol mustaqil modullar: `/tavsiya-akkaunt/`, `/foydali-manba/`, `/postulat-aksioma/`, `/maxsus-iboralar/`.
 - Har bir modul o‘z HTML, CSS va JavaScript qatlamiga ega. Modullar bir-birining ichki holati va ish jarayonini boshqarmaydi.
 - FM mavjud papkasi va uning fayllari ushbu arxitektura o‘zgarishida tahrirlanmadi.
 
