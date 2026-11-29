@@ -1263,4 +1263,4 @@ MI avvalgi studiyalar tartibiga mos yetti bosqichga ajratildi. HOOK endi avtomat
 
 
 ### Yagona vizual standart
-TA mobil studiyasi ko‘rinishi barcha studiyalar uchun asosiy dizayn namunasi hisoblanadi. Umumiy interfeys `assets/css/studio-theme.css` orqali boshqariladi; har bir modul o‘z funksional bosqichlari va mazmunini mustaqil saqlaydi.
+TA mobil studiyasi ko‘rinishi faol to‘rtta studiya (TA, FM, PA, MI) uchun asosiy dizayn namunasi hisoblanadi. Umumiy interfeys `assets/css/studio-theme.css` orqali boshqariladi; har bir modul o‘z funksional bosqichlari va mazmunini mustaqil saqlaydi.
