@@ -322,4 +322,4 @@ Aqlli avtomatik animatsiya tanlangan vizual profilga qarab reveal va 3D aylanish
 
 
 ## Yagona studiya vizual qatlami
-Barcha studiyalar (TA, FM, PA, MI, QF) `assets/css/studio-theme.css` umumiy qatlamidan foydalanadi. Modulning o‘z CSS fayli komponentlar va maxsus joylashuvni boshqaradi; umumiy qatlam esa ranglar, yuqori panel, kartalar, formalar, tugmalar, bosqich indikatorlari va mobil o‘lchamlarni bir xilda ushlab turadi. Umumiy tema funksional JavaScript yoki bosqichlar ketma-ketligini o‘zgartirmasligi kerak.
+Barcha faol studiyalar (TA, FM, PA, MI) `assets/css/studio-theme.css` umumiy qatlamidan foydalanadi. Modulning o‘z CSS fayli komponentlar va maxsus joylashuvni boshqaradi; umumiy qatlam esa ranglar, yuqori panel, kartalar, formalar, tugmalar, bosqich indikatorlari va mobil o‘lchamlarni bir xilda ushlab turadi. Umumiy tema funksional JavaScript yoki bosqichlar ketma-ketligini o‘zgartirmasligi kerak.
