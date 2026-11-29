@@ -866,3 +866,9 @@ Suhbatdagi buyruqlar quyidagicha talqin qilinadi:
 - Kalit iboralar normalizatsiyasi va sinonimlar orqali mavzuga mos model aniqlanadi. Bu deterministik qoidalar; AI tomonidan faktni tekshirish emas.
 - Telefonning native ekran yozuvi saqlanadi; ichki MP4 eksporti va audio/musiqa montaji qo‘shilmadi.
 - QF 0.16.0 o‘zgarishlari faqat QF fayllariga tegishli. TA va FM manba fayllari o‘zgartirilmadi.
+
+
+## 0.10.5 — Unified Studio Theme
+- TA mobil studiyasi skrinshoti NEX studiyalarining yagona interfeys standarti sifatida joriy qilindi.
+- TA, FM, PA, MI va QF sahifalari `assets/css/studio-theme.css` orqali umumiy rang, panel, tugma, navigatsiya va mobil moslashuv qoidalarini ulashadi.
+- Modullarning o‘ziga xos bosqichlari, kontent modeli va JavaScript funksiyalari saqlanadi.
