@@ -28,3 +28,9 @@
 
 - Amaldagi himoyalangan FM sahifasida ko‘rsatilgan versiya asos qilib olindi. Modul fayllari o‘zgartirilmagan.
 - Ushbu boshlang‘ich qayd oldingi umumiy CHANGELOG tarixidan ko‘chirilgan to‘liq modul tarixini anglatmaydi; keyingi modulga tegishli o‘zgarishlar shu faylda alohida qayd etiladi.
+
+
+## 0.10.2 — Yagona NEX vizual standarti
+- TA mobil studiyasi skrinshotidagi to‘q ko‘k fon, moviy kontur, yumaloq panellar va yorqin gradient boshqaruv elementlari umumiy dizayn standarti sifatida ulandi.
+- Umumiy tema `assets/css/studio-theme.css` faylidan yuklanadi; modul bosqichlari, matnlari va funksional mantiqi saqlandi.
+- Mobil ekranlarda panellar, boshqaruv elementlari va tugmalar uchun bir xil kontrast va o‘lcham qoidalari qo‘llandi.
