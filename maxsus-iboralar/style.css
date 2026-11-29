@@ -190,3 +190,12 @@ body.recording-mode .mi-ta-studio .timeline,body.recording-mode .mi-ta-studio .s
 body.recording-mode .mi-ta-studio .play-controls{position:fixed;bottom:max(18px,env(safe-area-inset-bottom));left:0;right:0;z-index:10000;justify-content:center;padding:10px}
 body.recording-mode .mi-ta-studio .record-tip{display:none}
 body.recording-mode .mi-ta-studio #recordExit{display:inline-flex!important;position:fixed;right:14px;top:max(14px,env(safe-area-inset-top));z-index:10001}
+
+
+/* MI v0.14.6 — TA-style recording controls */
+.mi-ta-studio .play-controls #recordPause{min-height:42px;padding:9px 16px;border:1px solid #4778a8;border-radius:11px;background:linear-gradient(145deg,#102b4b,#091a30);color:#eaf6ff;font-weight:850}
+.mi-ta-studio .play-controls #recordExit{min-height:42px;padding:9px 16px;border:1px solid #8bdcff;border-radius:11px;background:linear-gradient(110deg,#dff7ff,#72ceff,#168cff);color:#06172b;font-weight:900}
+body.recording-mode .mi-ta-studio .play-controls #recordPause{display:inline-flex!important;position:fixed;left:50%;bottom:max(18px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:10002;min-width:150px;justify-content:center;background:linear-gradient(110deg,#dff7ff,#72ceff,#168cff);color:#06172b;border-color:#c9efff;box-shadow:0 5px 22px #168cff55}
+body.recording-mode .mi-ta-studio .play-controls #recordExit{display:inline-flex!important;position:fixed;right:14px;top:max(14px,env(safe-area-inset-top));z-index:10003}
+body.recording-mode .mi-ta-studio .play-controls{pointer-events:none}
+body.recording-mode .mi-ta-studio .play-controls button{pointer-events:auto}
