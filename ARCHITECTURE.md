@@ -203,9 +203,9 @@ MI v0.10.1 — ibora ma’lumotlari formasi va sessiya tiklash mavjud bo‘lgan 
 - Audio va musiqa tashqi ilovada; telefon native screen recorder ishlatiladi, ichki MP4 eksporti yo‘q.
 
 
-## PA — Postulat va aksioma (0.1.0)
+## PA — Postulat va aksioma (0.3.0)
 
-PA mustaqil modul bo‘lib, QF’ning yetti bosqichli Reels Studio mexanizmi va NEX outro qatlamini qayta ishlatadi. Mazmun modeli fakt tekshiruvidan tamoyil/aksioma turi, bilim sohasi, nazariy asos, qo‘llanish doirasi va cheklovga o‘zgartirilgan. Besh sahna: HOOK, TAMOYIL, MA’NO, QO‘LLANISH, CHEGARA VA XULOSA. 3D sahnalar abstrakt geometrik va mantiqiy kompozitsiyalardan foydalanadi; QF’ning faktga xos obyektlari PA ichida chaqirilmaydi.
+PA mustaqil modul sifatida o‘zining yetti bosqichli Reels Studio mexanizmi va NEX outro qatlamini ishlatadi. Mazmun modeli tamoyil/aksioma turi, bilim sohasi, nazariy asos, qo‘llanish doirasi va cheklovga tayangan. Besh sahna: HOOK, TAMOYIL, MA’NO, QO‘LLANISH, CHEGARA VA XULOSA. 3D sahnalar abstrakt geometrik va mantiqiy kompozitsiyalardan foydalanadi; eski QF fakt obyektlari va kodi PA runtime’iga ulanmagan.
 
 
 ### 6.11 MI v0.11.0 — birinchi to‘liq tipografik Reels studiyasi (2026-11-29)
