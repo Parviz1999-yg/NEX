@@ -1,3 +1,9 @@
+## MI 0.13.0 — yakuniy studio va liquid-metal outro (2026-11-29)
+
+- MI yakuniy sahifasi TA/FM studiyalariga mos boshqaruv + preview joylashuviga o‘tkazildi.
+- 5,2 soniyalik outro uchun xrom-suyuqlik oqimi 3D geometriyasi va NEX logotip reveal qo‘shildi.
+- Ibora profili/hash asosida asosiy 3D obyektlar farqlanadi; bu deterministik preset tizimi.
+
 ## [0.10.1] — 2026-11-29
 
 - TA, FM, QF va PA Reels studiyalarida yagona sessiya tiklash va tasdiqlangan «Yangi Reels» tozalash qoidasi joriy qilindi.
