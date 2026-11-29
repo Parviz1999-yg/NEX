@@ -248,5 +248,5 @@ function resetQuestionnaire(){exitRecord();pausePlayback();["kind","title","sour
 $("newReel").addEventListener("click",()=>{if(window.confirm("Yangi Reels boshlanadi. Joriy Reels matnlari va sozlamalari tozalanadi. Davom etasizmi?"))resetQuestionnaire();});
 document.addEventListener("visibilitychange",()=>{if(document.hidden){pausePlayback();if(raf)cancelAnimationFrame(raf);raf=0;}else if(renderer&&!raf)build3D();});
 document.querySelectorAll(".wizard-page").forEach(p=>{p.addEventListener("transitionend",()=>{});});
-restoreDraft();showStep(currentPage);renderSceneList();showScene(sceneIndex);refreshDuration();
+restoreDraft();showStep(currentPage);renderSceneList();showScene(sceneIndex);refreshDuration();if(currentPage===6)build3D();
 })();
