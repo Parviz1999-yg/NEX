@@ -86,24 +86,28 @@
 <div class="actions"><button class="btn secondary" id="backPalette">← Ranglar</button><button class="btn primary" id="toStudio">Yakuniy studiyani ochish ↗</button></div>
 </section>
 <section class="step-panel" data-panel="6">
-<div class="section-head"><div><div class="eyebrow">07 / NEX REELS STUDIO</div><h2>NEX Reels Studio</h2></div><span class="counter">07 — 07</span></div>
-<div class="final-summary" id="finalSummary">IBORA · HOOK · VIZUAL YO‘NALISH · RANG · ANIMATSIYA · UMUMIY DAVOMIYLIK</div>
+<div class="section-head"><div><div class="eyebrow">07 / NEX REELS STUDIO</div><h2>Yakuniy studiya</h2></div><span class="counter">07 — 07</span></div>
 <div class="studio-layout mi-final-layout">
+<div class="studio-controls">
+<div class="studio-card summary-card"><div class="eyebrow">REELS MA’LUMOTI</div><div class="final-summary" id="finalSummary">IBORA · HOOK · VIZUAL YO‘NALISH · RANG · ANIMATSIYA · UMUMIY DAVOMIYLIK</div></div>
+<div class="studio-card scene-duration-control"><label for="duration">Faol sahna davomiyligi</label><div class="duration-row"><input id="duration" type="range" min="1.5" max="9" step=".5" value="3.5"><output id="durationOut">3.5 soniya</output></div><p class="duration-summary">Har bir sahna vaqtini alohida belgilang. NEX outro avtomatik ravishda oxirida 5,2 soniya davom etadi.</p></div>
+<button class="btn secondary full" id="shuffleBackground" type="button">✧ Yangi kreativ variant</button>
+<div class="studio-card"><div class="eyebrow">SAHNALAR — 6 + NEX OUTRO</div><div id="timeline" class="timeline scene-picker"></div><div class="total-time">Umumiy davomiylik <b id="totalTime">00:00</b></div></div>
+<div class="studio-card active-scene-card"><div class="eyebrow">FAOL SAHNA TAHRIRI</div><b id="activeSceneName">HOOK</b><label for="activeText">Sahna matni</label><textarea id="activeText" rows="4"></textarea><button class="btn secondary full" id="applyScene">O‘zgarishni qo‘llash</button></div>
+<div class="studio-card small-note"><b>NEX LIQUID METAL OUTRO</b><p>Asosiy olti sahnadan keyin 5,2 soniyalik suyuq metall NEX yakuni ijro etiladi.</p></div>
+<div class="actions vertical"><button class="btn primary full" id="play">▶ Ko‘rishni boshlash</button><button class="btn secondary full" id="recordMode">⛶ Ekran yozish rejimi</button><button class="btn text-btn full" id="restart">↺ Boshidan boshlash</button></div>
+</div>
 <div class="preview-wrap"><div class="preview-top"><span>LIVE PREVIEW</span><span>1080 × 1920 · 9:16</span></div>
 <div class="preview" id="preview"><canvas id="bgCanvas" width="540" height="960"></canvas><div id="webglLayer"></div><canvas id="textCanvas" width="540" height="960"></canvas><div class="preview-vignette"></div></div>
-<div class="play-controls"><button id="play" class="round">▶</button><button id="restart" class="round">↺</button><span id="clock">00:00 / 00:00</span><span class="record-tip">Telefon ekran yozuvidan foydalaning</span></div>
+<div class="play-controls"><span id="clock">00:00 / 00:00</span><span class="record-tip">Ovoz va musiqa tashqi ilovada qo‘shiladi</span><button class="btn secondary" id="recordExit" hidden>← Studiyaga qaytish</button></div>
 </div>
-<div class="studio-controls">
-<div class="studio-card"><div class="eyebrow">SCENE TIMELINE</div><div id="timeline" class="timeline"></div><div class="total-time">Umumiy davomiylik <b id="totalTime">00:00</b></div></div>
-<div class="studio-card"><div class="eyebrow">FAOL SAHNA</div><b id="activeSceneName">HOOK</b><label for="activeText">Sahna matni</label><textarea id="activeText" rows="5"></textarea><label for="duration">Davomiyligi <output id="durationOut">3.5 s</output></label><input id="duration" type="range" min="1.5" max="9" step=".5" value="3.5"><button class="btn secondary full" id="applyScene">O‘zgarishni qo‘llash</button></div>
-<div class="studio-card small-note"><b>NEX OUTRO</b><p>Asosiy olti sahnadan keyin 5,2 soniyalik NEX outro ijro etiladi. Ekran yozuvini telefoningizda bajaring; ovoz va musiqa tashqi ilovada qo‘shiladi.</p></div>
-<div class="actions vertical"><button class="btn secondary full" id="backVisual">← Animatsiya sozlamalari</button><button class="btn primary full" id="newReel">＋ Yangi Reels</button></div>
-</div></div>
+</div>
+<div class="actions bottom-actions"><button class="btn secondary" id="backVisual">← Animatsiya sozlamalari</button><button class="btn primary" id="newReel">＋ Yangi Reels</button></div>
 </section>
 </div>
 <aside class="side-info"><div class="side-mark">NEX<span> / MI</span></div><div class="side-quote">“</div><p>Bir ibora.<br>Bir ma’no.<br><em>Bir butun hikoya.</em></p><div class="side-foot">FIKR VA IMKONIYATLAR MAKONI</div></aside>
 </section>
 <footer class="footer"><span>NEX — Fikr va imkoniyatlar makoni.</span><span>MI · MAXSUS IBORALAR</span></footer>
 </main>
-<script type="module" src="app.js?v=0.14.2"></script>
+<script type="module" src="app.js?v=0.14.4"></script>
 </body></html>
