@@ -1,1 +1,75 @@
-<!doctype html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#171326"><title>NEX — Maxsus iboralar</title><link rel="stylesheet" href="style.css?v=0.10.1"></head><body><header><a href="../" class="brand">NEX <span>/ MAXSUS IBORALAR</span></a><span class="ver">v0.10.1</span></header><main><a class="back" href="../">← Bosh sahifa</a><section class="hero"><p class="tag">04 — MUSTAQIL STUDIYA</p><h1>So‘zni tanlang.<br><i>Ma’nosini oching.</i></h1><p>Maxsus iborani mazmun, kontekst va qisqa vizual hikoya orqali ifodalash uchun mustaqil ish muhiti.</p></section><section class="panel"><h2>01 / Iboraning mazmuni</h2><label for="category">Iboraning xarakteri</label><select id="category"><option value="">Tanlang</option><option>Falsafiy</option><option>Motivatsion</option><option>Hayotiy</option><option>Ilmiy</option><option>Tarixiy</option><option>Mualliflik</option></select><label for="phrase">Asosiy ibora</label><textarea id="phrase" rows="2" maxlength="220" placeholder="Iborani aynan yozing..."></textarea><label for="author">Muallif yoki manba</label><input id="author" placeholder="Muallif nomi yoki manba (noma’lum bo‘lsa, shunday belgilang)"><label for="meaning">Mazmuni va talqini</label><textarea id="meaning" rows="4" placeholder="Iboraning asosiy g‘oyasi nimada?"></textarea><label for="context">Qaysi vaziyatda qo‘llanadi?</label><textarea id="context" rows="3" placeholder="Hayotiy misol yoki qo‘llanish konteksti"></textarea><label for="hook">HOOK</label><textarea id="hook" rows="2" placeholder="Tomoshabinni qiziqtiruvchi boshlanish"></textarea><label for="ending">Yakuniy fikr yoki chorlov</label><textarea id="ending" rows="2" placeholder="Tomoshabinga qoldiriladigan xulosa"></textarea><div class="actions"><button class="primary" id="compose">Matnni yig‘ish</button><button class="secondary" id="newReel">＋ Yangi Reels</button></div><pre id="result">Tayyor matn shu yerda paydo bo‘ladi.</pre></section><section class="panel visual"><div><p class="tag">02 / VIZUAL KONSEPSIYA</p><h2>Tipografika va mazmun uyg‘unligi</h2><p>Iboraning kayfiyati va ma’nosiga mos vizual yo‘nalish keyingi bosqichda tanlanadi. Matnning o‘zi asosiy vizual obyekt bo‘lib qoladi.</p></div><div class="type-stage"><span>NEX</span><b>“ … ”</b><small>TYPOGRAPHIC STORY LAYER</small></div></section></main><script src="app.js?v=0.10.1"></script></body></html>
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101116"><title>NEX — MI / Maxsus iboralar</title>
+<link rel="stylesheet" href="style.css?v=0.11.0">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="../">NEX <span>/ MI — MAXSUS IBORALAR</span></a><div class="top-meta"><span class="live-dot"></span><span>MI STUDIO</span><b>v0.11.0</b></div></header>
+<main class="shell">
+<a class="back" href="../">← NEX bosh sahifa</a>
+<section class="intro"><div class="eyebrow">TYPOGRAPHIC STORY LAB · 04</div><h1>So‘zni tanlang.<br><em>Ma’nosini oching.</em></h1><p>Iborani, uning muallifini va g‘oyasini yagona vizual hikoyaga aylantiring.</p></section>
+<nav class="steps" aria-label="Ish bosqichlari">
+<button class="step active" data-step="0"><i>01</i><span>IBORA</span></button><button class="step" data-step="1"><i>02</i><span>SSENARIY</span></button><button class="step" data-step="2"><i>03</i><span>OHANG</span></button><button class="step" data-step="3"><i>04</i><span>VIZUAL</span></button><button class="step" data-step="4"><i>05</i><span>STUDIO</span></button>
+</nav>
+<section class="workspace">
+<div class="editor">
+<section class="step-panel active" data-panel="0">
+<div class="section-head"><div><div class="eyebrow">01 / SOURCE MATERIAL</div><h2>Ibora ma’lumotlari</h2></div><span class="counter">01 — 05</span></div>
+<label for="category">Iboraning xarakteri</label><select id="category"><option value="">Tanlang</option><option>Falsafiy</option><option>Motivatsion</option><option>Hayotiy</option><option>Ilmiy</option><option>Tarixiy</option><option>Mualliflik</option></select>
+<label for="phrase">Asosiy ibora <small>220 belgigacha</small></label><textarea id="phrase" maxlength="220" rows="3" placeholder="Iborani asl shaklida kiriting..."></textarea>
+<div class="subhead"><span>MUALLIF HAQIDA</span><span class="line"></span></div>
+<label for="author">Muallifning to‘liq ismi</label><input id="author" placeholder="Masalan: Alisher Navoiy">
+<div class="two"><div><label for="authorYears">Yashagan yillari</label><input id="authorYears" placeholder="1441–1501"></div><div><label for="authorRole">Kasbi / faoliyati</label><input id="authorRole" placeholder="Shoir, mutafakkir"></div></div>
+<label for="authorCountry">Mamlakat yoki davr</label><input id="authorCountry" placeholder="Mavjud bo‘lsa kiriting">
+<label for="authorBio">Qisqacha tarjimayi holi</label><textarea id="authorBio" rows="3" placeholder="Muallif kim bo‘lgan? Uning ijodiy yoki ilmiy faoliyati nimasi bilan muhim?"></textarea>
+<label for="authorWorks">Mashhur asarlari / ishlari</label><input id="authorWorks" placeholder="Asarlar yoki muhim ishlari">
+<label for="attribution">Iboraning muallifga tegishliligi</label><select id="attribution"><option value="verified">Manbada tasdiqlangan</option><option value="attributed">Muallifga nisbat beriladi, tekshirilmagan</option><option value="unknown">Muallifi noma’lum</option><option value="user">Foydalanuvchi muallifligi</option></select>
+<div class="subhead"><span>IBORA TALQINI</span><span class="line"></span></div>
+<label for="meaning">Mazmuni va talqini</label><textarea id="meaning" rows="3" placeholder="Iboraning asosiy g‘oyasi va mazmuni..."></textarea>
+<label for="context">Tarixiy yoki hayotiy kontekst</label><textarea id="context" rows="3" placeholder="Qayerda, qachon yoki qanday vaziyatda ishlatilgan?"></textarea>
+<div class="actions"><button class="btn primary" id="toScript">Ssenariyga o‘tish ↗</button></div>
+</section>
+<section class="step-panel" data-panel="1">
+<div class="section-head"><div><div class="eyebrow">02 / STORY STRUCTURE</div><h2>Olti sahnali ssenariy</h2></div><span class="counter">02 — 05</span></div>
+<p class="hint">Maydonlar avtomatik boshlang‘ich matn bilan to‘ldiriladi. Har bir sahnani erkin tahrirlashingiz mumkin.</p>
+<div id="sceneFields" class="scene-fields"></div>
+<div class="actions"><button class="btn secondary" id="regenerate">↻ Matnni qayta yig‘ish</button><button class="btn primary" id="toTone">Ohangni tanlash ↗</button></div>
+</section>
+<section class="step-panel" data-panel="2">
+<div class="section-head"><div><div class="eyebrow">03 / NARRATIVE TONE</div><h2>Bayon ohangi</h2></div><span class="counter">03 — 05</span></div>
+<label for="tone">Hikoya qanday ohangda yangrasin?</label><select id="tone"><option>Jiddiy va falsafiy</option><option>Sodda va tushunarli</option><option>Ilhomlantiruvchi</option><option>Tahliliy va mulohazali</option><option>Sirli va kinematik</option><option>Nafis va poetik</option></select>
+<label for="audience">Asosiy auditoriya</label><select id="audience"><option>Keng auditoriya</option><option>Yoshlar</option><option>Talabalar</option><option>Mutaxassislar</option><option>Ijodkorlar</option></select>
+<div class="note"><b>Ohang nimani o‘zgartiradi?</b><p>Matn ritmi, tipografik urg‘u, sahna davomiyligi va harakat tezligi. Asl ibora va muallifga oid ma’lumotlar o‘zgartirilmaydi.</p></div>
+<div class="actions"><button class="btn primary" id="toVisual">Vizual tahlil ↗</button></div>
+</section>
+<section class="step-panel" data-panel="3">
+<div class="section-head"><div><div class="eyebrow">04 / SMART VISUAL ENGINE</div><h2>Aqlli vizual profil</h2></div><span class="counter">04 — 05</span></div>
+<div class="profile-card"><div class="profile-orb" id="profileOrb"></div><div><div class="eyebrow">AUTOMATICALLY SELECTED</div><h3 id="profileName">Editorial Composition</h3><p id="profileReason">Matn mazmuniga mos profil.</p></div></div>
+<div class="control"><label for="intensity">Vizual intensivlik <output id="intensityOut">70%</output></label><input id="intensity" type="range" min="25" max="100" value="70"></div>
+<div class="control"><label for="motion">Harakat tezligi <output id="motionOut">55%</output></label><input id="motion" type="range" min="20" max="100" value="55"></div>
+<p class="hint">Profil matn va kategoriya asosida qoidalar bilan tanlanadi. Bu mualliflik yoki iqtibos manbasini tekshiruvchi AI emas.</p>
+<div class="actions"><button class="btn secondary" id="backTone">← Orqaga</button><button class="btn primary" id="toStudio">Studiyani ochish ↗</button></div>
+</section>
+<section class="step-panel" data-panel="4">
+<div class="section-head"><div><div class="eyebrow">05 / NEX REELS STUDIO</div><h2>Jonli Reels studiyasi</h2></div><span class="counter">05 — 05</span></div>
+<div class="studio-layout">
+<div class="preview-wrap"><div class="preview-top"><span>LIVE PREVIEW</span><span>1080 × 1920 · 9:16</span></div>
+<div class="preview" id="preview"><canvas id="bgCanvas" width="540" height="960"></canvas><div id="webglLayer"></div><canvas id="textCanvas" width="540" height="960"></canvas><div class="preview-vignette"></div></div>
+<div class="play-controls"><button id="play" class="round">▶</button><button id="restart" class="round">↺</button><span id="clock">00:00 / 00:00</span><span class="record-tip">Telefon ekran yozuvidan foydalaning</span></div>
+</div>
+<div class="studio-controls">
+<div class="studio-card"><div class="eyebrow">SCENE TIMELINE</div><div id="timeline" class="timeline"></div><div class="total-time">Umumiy davomiylik <b id="totalTime">00:00</b></div></div>
+<div class="studio-card"><div class="eyebrow">FAOL SAHNA</div><b id="activeSceneName">HOOK</b><label for="activeText">Sahna matni</label><textarea id="activeText" rows="5"></textarea><label for="duration">Davomiyligi <output id="durationOut">3.5 s</output></label><input id="duration" type="range" min="1.5" max="9" step=".5" value="3.5"><button class="btn secondary full" id="applyScene">O‘zgarishni qo‘llash</button></div>
+<div class="studio-card small-note"><b>NEX OUTRO</b><p>Asosiy sahnalardan keyin 5,2 soniyalik brend yakuni alohida ijro etiladi. Ovoz va musiqa tashqi ilovada qo‘shiladi.</p></div>
+<div class="actions vertical"><button class="btn secondary full" id="backVisual">← Vizual sozlamalar</button><button class="btn primary full" id="newReel">＋ Yangi Reels</button></div>
+</div></div>
+</section>
+</div>
+<aside class="side-info"><div class="side-mark">NEX<span> / MI</span></div><div class="side-quote">“</div><p>Bir ibora.<br>Bir muallif.<br><em>Bir butun hikoya.</em></p><div class="side-foot">FIKR VA IMKONIYATLAR MAKONI</div></aside>
+</section>
+<footer class="footer"><span>NEX — Fikr va imkoniyatlar makoni.</span><span>MI · MAXSUS IBORALAR</span></footer>
+</main>
+<script type="module" src="app.js?v=0.11.0"></script>
+</body></html>
