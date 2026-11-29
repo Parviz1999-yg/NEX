@@ -1,0 +1,159 @@
+/* NEX Unified Studio Theme v1.0.0
+   Visual reference: TA mobile studio screenshot supplied by the user.
+   Shared presentation only; module structure and behavior remain independent. */
+:root{
+  color-scheme:dark;
+  --nex-bg:#061329;
+  --nex-bg-deep:#040d1e;
+  --nex-panel:#102747;
+  --nex-panel-deep:#091b35;
+  --nex-panel-soft:#0d2241;
+  --nex-line:#315b88;
+  --nex-line-bright:#4b9ce0;
+  --nex-blue:#168cff;
+  --nex-ice:#a7e6ff;
+  --nex-text:#f2f8ff;
+  --nex-muted:#a9c4e2;
+  --nex-radius:24px;
+}
+html{background:var(--nex-bg-deep)}
+body{
+  color:var(--nex-text)!important;
+  background:
+    radial-gradient(ellipse at 50% -18%,rgba(30,91,155,.46),transparent 58%),
+    linear-gradient(160deg,#081a35 0%,#06142b 58%,#040e20 100%)!important;
+}
+.topbar{
+  min-height:68px!important;
+  padding:12px clamp(16px,4.5vw,42px)!important;
+  background:rgba(5,17,37,.96)!important;
+  border-bottom:1px solid rgba(75,156,224,.58)!important;
+  box-shadow:0 8px 28px rgba(0,0,0,.24)!important;
+  backdrop-filter:blur(16px);
+}
+.brand{
+  color:#f4faff!important;
+  background:linear-gradient(105deg,#fff 0%,#b9e8ff 32%,#fff 48%,#5bbcff 72%,#eaf8ff 100%);
+  background-size:220% auto;
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;
+  animation:nexUnifiedMetal 9s linear infinite;
+  font-weight:950!important;letter-spacing:.13em!important;
+}
+.brand span{color:#8bd4ff!important;-webkit-text-fill-color:#8bd4ff!important}
+.topbar-meta,.top-meta{gap:10px;color:#a9dfff!important}
+.app-version,.top-meta b{
+  border:1px solid #4a83b5!important;border-radius:999px!important;
+  background:#0a1e3a!important;color:#c6eaff!important;
+  padding:5px 10px!important;font-weight:850;
+}
+main,.shell{color:var(--nex-text)!important}
+.eyebrow,.counter,.step,.hint,.section-copy,.topbar #stepLabel{
+  color:#82caff!important;letter-spacing:.16em;
+}
+.panel,.step-panel,.studio-card,.studio-controls.panel,.form-panel,.final-summary,.profile-card{
+  color:var(--nex-text)!important;
+  background:linear-gradient(150deg,rgba(19,47,82,.98),rgba(7,24,48,.99))!important;
+  border:1px solid var(--nex-line)!important;
+  border-radius:var(--nex-radius)!important;
+  box-shadow:0 18px 48px rgba(0,0,0,.28),inset 0 1px rgba(255,255,255,.055)!important;
+}
+.panel,.step-panel,.studio-card,.studio-controls.panel{padding:clamp(18px,3.2vw,30px)}
+.intro h1,.studio-heading h2,.section-head h2,.wizard-page h2,.page-heading h2{
+  color:#f3f9ff!important;
+}
+.intro p,.page-heading p,.section-copy,.hint,.small-note{color:var(--nex-muted)!important}
+.progress-track,.timeline,.studio-timeline{
+  background:#1c3a60!important;border-radius:999px!important;overflow:hidden;
+}
+.progress-fill,.studio-timeline span,.timeline div{
+  background:linear-gradient(90deg,#a8eaff 0%,#5bc4ff 48%,#168cff 100%)!important;
+}
+.progress-steps span,.step{border-color:var(--nex-line)!important}
+.progress-steps span.current,.progress-steps span.done,.step.active{
+  background:linear-gradient(120deg,#c7f0ff,#168cff)!important;
+  color:#06172b!important;border-color:#b5eaff!important;
+  box-shadow:0 0 18px rgba(22,140,255,.22);
+}
+.category,.choice,.option,.palette,.scene-chip,.timeline button,.direction{
+  color:#eaf6ff!important;
+  background:linear-gradient(145deg,#102d50,#081a34)!important;
+  border:1px solid var(--nex-line)!important;border-radius:14px!important;
+  transition:background .18s ease,border-color .18s ease,transform .18s ease,box-shadow .18s ease;
+}
+.category.selected,.choice.selected,.option.selected,.palette.selected,
+.scene-chip.active,.timeline button.active,.direction.selected{
+  color:#fff!important;
+  background:linear-gradient(130deg,#1a5c9c,#147fd5)!important;
+  border-color:#9bdfff!important;
+  box-shadow:0 0 0 1px rgba(139,220,255,.2),inset 0 1px rgba(255,255,255,.18)!important;
+}
+.category:focus-visible,.choice:focus-visible,.option:focus-visible,.palette:focus-visible,
+.scene-chip:focus-visible,.btn:focus-visible,.primary-btn:focus-visible,.secondary-btn:focus-visible{
+  outline:3px solid #a6e6ff!important;outline-offset:3px;
+}
+input:not([type=range]),select,textarea{
+  color:#f2f8ff!important;background:#06172f!important;
+  border:1px solid #315b88!important;border-radius:12px!important;
+}
+input::placeholder,textarea::placeholder{color:#86a6c8!important}
+input:focus,select:focus,textarea:focus{
+  border-color:#83d9ff!important;box-shadow:0 0 0 3px rgba(22,140,255,.2)!important;outline:none;
+}
+input[type=range]{accent-color:#76d8ff}
+.primary-btn,.btn.primary,.full-btn,.studio-playback button.primary{
+  color:#04152b!important;
+  background:linear-gradient(110deg,#e6f9ff 0%,#83d8ff 43%,#168cff 100%)!important;
+  border:1px solid #d0f2ff!important;border-radius:14px!important;
+  box-shadow:0 5px 22px rgba(22,140,255,.3)!important;
+  min-height:52px;font-weight:900!important;
+}
+.secondary-btn,.btn.secondary,.btn.ghost,.text-link{
+  color:#eaf6ff!important;
+  background:linear-gradient(145deg,#102d50,#091c37)!important;
+  border:1px solid #477eaf!important;border-radius:14px!important;min-height:48px;
+}
+.actions,.wizard-actions,.bottom-actions{gap:10px}
+.scene-duration-control,.summary,.note,.final-summary,.profile-card,.record-tip{
+  color:#edf7ff!important;
+  background:linear-gradient(145deg,#102d50,#081a34)!important;
+  border:1px solid #315b88!important;border-radius:17px!important;
+}
+.summary{line-height:1.65}
+.scene-duration-control{padding:16px!important}
+.scene-duration-control output,.duration-row output,.duration-value output{
+  color:#a6e7ff!important;font-weight:900!important;
+}
+.scene-list{gap:8px!important}
+.scene-chip{min-height:44px!important;font-weight:800!important}
+.reel-frame,.preview,.preview-wrap{
+  border:1px solid #65baff!important;border-radius:18px!important;
+  box-shadow:0 16px 44px rgba(0,0,0,.36),0 0 24px rgba(22,140,255,.16)!important;
+  overflow:hidden;
+}
+.record-controls{
+  background:rgba(5,20,42,.96)!important;border:1px solid #477eaf!important;
+  border-radius:16px!important;backdrop-filter:blur(12px);
+}
+.record-controls button{background:#12375d!important;border:1px solid #477eaf!important;border-radius:11px!important}
+.palette-note{border-color:#315b88!important;border-left-color:#168cff!important;background:#0d2850!important;color:#e4f4ff!important}
+@keyframes nexUnifiedMetal{0%{background-position:0% center}100%{background-position:220% center}}
+@media(max-width:700px){
+  .topbar{min-height:64px!important;padding-inline:14px!important}
+  .panel,.step-panel,.studio-card,.studio-controls.panel,.form-panel{border-radius:22px!important}
+  .primary-btn,.secondary-btn,.btn,.full-btn{min-height:50px}
+  .wizard-actions,.actions{gap:9px}
+  .studio-layout{gap:16px!important}
+  .studio-controls{min-width:0;width:100%}
+}
+@media(max-width:520px){
+  .topbar{gap:8px}
+  .brand{font-size:16px!important;letter-spacing:.1em!important}
+  .brand span{font-size:9px!important}
+  .app-version{font-size:9px!important;padding:4px 8px!important}
+  .panel,.step-panel,.studio-card,.studio-controls.panel,.form-panel{padding:16px!important}
+  .wizard-actions{gap:8px}
+  .wizard-actions button,.wizard-actions a{font-size:12px;padding:11px 9px}
+  .bottom-actions{flex-wrap:wrap}
+  .bottom-actions>*{min-width:130px}
+}
