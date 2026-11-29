@@ -39,3 +39,11 @@
 - Tanlangan sozlamalar 2D preview fon/typografika va 3D harakat tezligiga tatbiq qilinadi.
 - Yakuniy studiyada ibora, HOOK, tanlangan sozlamalar va umumiy vaqt ko‘rsatiladi; olti sahna va 5,2 soniyalik NEX outro bir timeline’da ko‘riladi.
 - Eski MI 0.11.1 sessiyasidagi avvalgi 05-bosqich (studio) yangi 07-bosqichga ko‘chiriladi. TA/FM/QF/PA kodlari o‘zgartirilmadi.
+
+## [0.13.0] — 2026-11-29
+
+- Yakuniy Reels Studio sahifasi TA/FM studiyalaridagi boshqaruv-paneli va preview tartibiga moslashtirildi; mobil ko‘rinishda boshqaruvlar va 9:16 preview vertikal joylashadi.
+- Timeline’dagi NEX outro bandi bosilganda 5,2 soniyalik yakuniy sahnaga bevosita o‘tadi.
+- Outro 3D qatlamiga xrom-suyuqlik oqimini ifodalovchi metall lentalar va orbit geometriyalari qo‘shildi; NEX logotipi oqim ustida ochiladi.
+- Asosiy 3D obyekt ibora profili va ibora matni hash qiymatiga qarab farqlanadi; vizual natija deterministik presetlar asosida o‘zgaradi, generativ AI emas.
+- TA/FM/QF/PA modullari o‘zgartirilmadi. Haqiqiy qurilma/WebGL tekshiruvi alohida talab etiladi.
