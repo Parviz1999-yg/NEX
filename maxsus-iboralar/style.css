@@ -199,3 +199,20 @@ body.recording-mode .mi-ta-studio .play-controls #recordPause{display:inline-fle
 body.recording-mode .mi-ta-studio .play-controls #recordExit{display:inline-flex!important;position:fixed;right:14px;top:max(14px,env(safe-area-inset-top));z-index:10003}
 body.recording-mode .mi-ta-studio .play-controls{pointer-events:none}
 body.recording-mode .mi-ta-studio .play-controls button{pointer-events:auto}
+
+
+/* MI v0.15.1 — scene-by-scene timing and compact auto-hiding recording controls */
+.mi-ta-studio .scene-time-row{display:grid;grid-template-columns:1fr minmax(90px,1.3fr) auto;align-items:center;gap:10px;margin-top:10px;padding:10px 12px;border:1px solid #254d78;border-radius:10px;background:#071a32}
+.mi-ta-studio .scene-time-row label{font-size:11px;font-weight:800;color:#cceaff}
+.mi-ta-studio .scene-time-row input{width:100%;min-width:0;accent-color:#168cff}
+.mi-ta-studio .scene-time-row output{min-width:78px;text-align:right;color:#9fe4ff;font-size:11px;font-weight:850;font-variant-numeric:tabular-nums}
+.mi-ta-studio .scene-field{padding:14px!important}
+.mi-ta-studio .scene-chip{line-height:1.35}
+body.recording-mode .mi-ta-studio .play-controls{position:fixed!important;left:50%!important;right:auto!important;top:auto!important;bottom:max(18px,env(safe-area-inset-bottom))!important;transform:translateX(-50%);z-index:10010;display:flex!important;align-items:center;justify-content:center;gap:10px;width:max-content;max-width:calc(100vw - 24px);padding:9px 11px;border:1px solid #4778a8;border-radius:15px;background:#07182df2;box-shadow:0 8px 30px #0008;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .2s ease,visibility .2s ease}
+body.recording-mode.record-controls-visible .mi-ta-studio .play-controls{opacity:1;visibility:visible;pointer-events:auto}
+body.recording-mode .mi-ta-studio .play-controls #recordPause,body.recording-mode .mi-ta-studio .play-controls #recordExit{position:static!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;transform:none!important;display:inline-flex!important;min-width:0;min-height:42px;white-space:nowrap;box-shadow:none}
+body.recording-mode .mi-ta-studio .play-controls #recordPause{min-width:112px}
+body.recording-mode .mi-ta-studio #recordExit[hidden]{display:none!important}
+body.recording-mode .mi-ta-studio .play-controls{pointer-events:none}
+body.recording-mode.record-controls-visible .mi-ta-studio .play-controls,body.recording-mode.record-controls-visible .mi-ta-studio .play-controls button{pointer-events:auto}
+@media(max-width:420px){.mi-ta-studio .scene-time-row{grid-template-columns:1fr auto}.mi-ta-studio .scene-time-row label{grid-column:1/-1}.mi-ta-studio .scene-time-row input{grid-column:1}.mi-ta-studio .scene-time-row output{grid-column:2}}
