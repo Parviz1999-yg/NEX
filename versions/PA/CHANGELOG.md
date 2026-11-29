@@ -1,3 +1,9 @@
+## 0.2.9 — Unified mobile interface
+
+- Yagona mobil interfeys: to‘q ko‘k gradient, moviy konturlar, yumaloq panellar, bir xil tugma va maydon uslubi. PA mazmuniy funksiyalari saqlandi.
+- Existing studio workflows and content fields were not intentionally changed.
+- Visual validation on a physical Android device is still pending.
+
 ## [0.2.8] — 2026-11-29
 
 - PA sessiya tiklashi joriy sahifa, tanlangan sahna va kreativ variant indeksini ham qamrab oladi.
