@@ -65,3 +65,9 @@
 - Outro 3D qatlamiga xrom-suyuqlik oqimini ifodalovchi metall lentalar va orbit geometriyalari qo‘shildi; NEX logotipi oqim ustida ochiladi.
 - Asosiy 3D obyekt ibora profili va ibora matni hash qiymatiga qarab farqlanadi; vizual natija deterministik presetlar asosida o‘zgaradi, generativ AI emas.
 - TA/FM/QF/PA modullari o‘zgartirilmadi. Haqiqiy qurilma/WebGL tekshiruvi alohida talab etiladi.
+
+
+## 0.14.3 — Yagona NEX vizual standarti
+- TA mobil studiyasi skrinshotidagi to‘q ko‘k fon, moviy kontur, yumaloq panellar va yorqin gradient boshqaruv elementlari umumiy dizayn standarti sifatida ulandi.
+- Umumiy tema `assets/css/studio-theme.css` faylidan yuklanadi; modul bosqichlari, matnlari va funksional mantiqi saqlandi.
+- Mobil ekranlarda panellar, boshqaruv elementlari va tugmalar uchun bir xil kontrast va o‘lcham qoidalari qo‘llandi.
