@@ -8,7 +8,7 @@ const defaults=()=>({category:"",phrase:"",author:"",authorYears:"",authorRole:"
 let data=defaults();
 function save(){try{sessionStorage.setItem(KEY,JSON.stringify({data,page:state.page,active:state.active,scenes:state.scenes,profile:state.profile}));}catch(e){}}
 function load(){try{const d=JSON.parse(sessionStorage.getItem(KEY)||"null");if(!d)return;data={...defaults(),...(d.data||{})};state.page=Math.min(4,Math.max(0,d.page||0));state.active=d.active||0;state.scenes=Array.isArray(d.scenes)?d.scenes:[];state.profile=d.profile||null;fields.forEach(id=>{if($(id))$(id).value=data[id]??"";});}catch(e){}}
-function go(n){state.page=n;document.querySelectorAll(".step").forEach((b,i)=>b.classList.toggle("active",i===n));document.querySelectorAll(".step-panel").forEach((p,i)=>p.classList.toggle("active",i===n));save();if(n===3)chooseProfile();if(n===4){if(!state.scenes.length)buildScript();buildTimeline();drawFrame();}}
+function go(n){state.page=n;document.querySelectorAll(".step").forEach((b,i)=>b.classList.toggle("active",i===n));document.querySelectorAll(".step-panel").forEach((p,i)=>p.classList.toggle("active",i===n));save();if(n===3)chooseProfile();if(n===4){if(!state.scenes.length)buildScript();syncActive();buildTimeline();setupThree();drawFrame();}}
 document.querySelectorAll(".step").forEach(b=>b.addEventListener("click",()=>go(+b.dataset.step)));
 fields.forEach(id=>{if($(id))$(id).addEventListener("input",()=>{data[id]=$(id).type==="range"?+$(id).value:$(id).value;save();});});
 function authorLine(){let s=data.author||"Muallif noma’lum";if(data.authorYears)s+=" ("+data.authorYears+")";return s;}
