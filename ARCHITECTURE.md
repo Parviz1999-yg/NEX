@@ -310,3 +310,12 @@ MI wizard avvalgi NEX studiyalarining boshqaruv tartibiga moslashtirildi:
 HOOK uchun avtomatik fallback qat’iy olib tashlangan. HOOK bo‘sh bo‘lsa, ssenariy va yakuniy studiyaga o‘tish bloklanadi. Ssenariyni qayta yig‘ish foydalanuvchi yozgan HOOK matnini saqlaydi. Visual style, palette va animation qiymatlari modulga xos `sessionStorage` holatida saqlanadi. MI 0.11.1 sessiyasida oldingi `page=4` studio holati yangi yetti bosqichli oqimdagi `page=6` ga ko‘chiriladi; yangi sessiya sxemasi bu migratsiyani faqat eski saqlangan ma’lumotga qo‘llaydi.
 
 Aqlli avtomatik animatsiya tanlangan vizual profilga qarab reveal va 3D aylanish tezligini moslaydi; qolgan rejimlar harakat ritmini belgilaydi. Rang palitrasi 2D fon, tipografika urg‘usi va yorug‘lik aksentlariga tatbiq etiladi. Gibrid yo‘nalish 2D matn/fon va shaffof WebGL dekor qatlamini saqlaydi. Real Android/desktop brauzer va WebGL sinovi hali bajarilishi kerak.
+
+
+## MI 0.13.0 — Yakuniy studio va liquid-metal outro
+
+- MI yakuniy Studio sahifasi TA/FM namunasidagi ikki ustunli ish maydonidan foydalanadi: chapda xulosa, timeline va faol sahna boshqaruvi; o‘ngda 9:16 preview. Mobil ekranlarda bloklar bitta ustunda joylashadi.
+- Timeline’dagi `NEX LIQUID METAL OUTRO` bandi 5,2 soniyalik yakuniy segmentga bevosita olib boradi.
+- Outro Three.js qatlamida xrom materialli egri tubular lentalar va metall knot geometriyasi oqim kompozitsiyasini hosil qiladi; NEX yozuvi oqim ustida paydo bo‘ladi.
+- Asosiy sahna markaziy 3D obyekti deterministik vizual profil va ibora hash qiymatiga qarab tanlanadi. Bu presetlar asosidagi farqlash; generativ AI emas.
+- MI o‘z CSS/JS/HTML chegarasida qoladi. TA va FM etalon fayllariga o‘zgartirish kiritilmaydi.
