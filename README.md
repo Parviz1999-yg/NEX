@@ -19,10 +19,10 @@ NEX to‘rtta asosiy moduldan tashkil topadi. Har bir modul o‘z interfeysi, is
 
 | Qisqartma | Modul nomi | Holati |
 |---|---|---|
-| **TA** | Tavsiya akkaunt | **0.10.4 — ANKETA MAYDONLARI TOZALANGAN** |
-| **FM** | Foydali manba | **0.9.9 — QIDIRUV YO‘RIQNOMASI SAQLANGAN** |
-| **PA** | Postulat va aksioma | **0.1.0 — BIRINCHI MUSTAQIL VERSIYA** |
-| **MI** | Maxsus iboralar | **0.13.0 — STUDIYA INTERFEYSI + LIQUID METAL OUTRO** |
+| **TA** | Tavsiya akkaunt | **0.10.6 — himoyalangan etalon** |
+| **FM** | Foydali manba | **0.10.2 — muhofazalangan modul** |
+| **PA** | Postulat va aksioma | **0.3.0 — faol modul** |
+| **MI** | Maxsus iboralar | **0.15.2 — TA uslubidagi 3D NEX outro** |
 
 ## 1. TA — Tavsiya akkaunt: himoyalangan etalon
 
@@ -68,45 +68,18 @@ FM manba turlari: Sayt, YouTube, Telegram va Kitob.
 
 **Holat:** tayyor, foydalanuvchi yangi topshiriq bermaguncha o‘zgartirishlar muzlatilgan.
 
-## QF — oldingi modul (arxiv)
+## QF — arxivlangan modul
 
-**Holat:** faol dashboarddan chiqarilgan. Uning kodlari `qiziqarli-fakt/` papkasida tarixiy nusxa sifatida saqlanadi; yangi faol yo‘nalish PA hisoblanadi.
+QF (Qiziqarli fakt) mustaqil faol studiya sifatida bekor qilingan va uning o‘rnini mazmunan boshqa yo‘nalishdagi PA — Postulat va aksioma egallagan. Eski QF manba kodi va versiya tarixi ishchi papkalardan chiqarilib, faqat tarixiy ma’lumot sifatida `archive/QF-legacy/` ichida saqlanadi.
 
-### Oldingi QF texnik qaydlari
-
-QF mustaqil modul sifatida rivojlantirilmoqda. 0.15.0 da “Fakt e’loni” sahnasiga markazdan kengayadigan ikki nurli chiziq, ular orasida ochiladigan yorqin ekran va keyin namoyon bo‘ladigan fakt matni animatsiyasi qo‘shildi. Three.js WebGL renderer, fakt matnidagi kalit iboralarga mos ayrim 3D sahna profillari, kamera va animatsiya boshqaruvlari hamda besh bosqichli ssenariy vaqt chizig‘i saqlangan. Kalit ibora mosligi qoidaviy ishlaydi; bu hali AI semantik tahlili yoki barcha faktlar uchun avtomatik 3D model yaratish emas. Ovoz yozish va musiqa yaratish/tanlash hozircha tashqi ilovalarda bajariladi; yakuniy audio-video yig‘ish ham tashqi montaj ilovasida amalga oshiriladi. QF ichida audio yozish, musiqa yaratish yoki audio montaj funksiyasi yo‘q.
-
-### QF 01 sahifasi — forma tuzilmasi (0.15.2)
-
-01 — Fakt ma’lumotlari sahifasida barcha kiritish maydonlari yagona `source-fields` forma konteyneriga yig‘ilgan. Fakt tasnifi va fan sohasi tanlovlari, sarlavha, manba nomi, dalil/tekshiruv izohi va tekshiruv holati bir xil vizual tizimda ko‘rsatiladi. Select, input va textarea elementlari uchun umumiy o‘lcham, fokus holati va vertikal oraliqlar belgilangan. O‘zgarish faqat QF moduliga tegishli; TA va FM himoyalangan fayllari o‘zgartirilmagan.
-
-### QF Reels sahnalari va LED fakt displeyi (0.15.3)
-
-Reels tasvir qatlamida HOOK, FAKT E’LONI, MAZMUN, HOLAT, YAKUN kabi texnik sahna nomlari va 01/05 tartib raqamlari chiqarilmaydi; videoda faqat mazmuniy matn va yakuniy NEX brend outro ko‘rinadi. 3D obyektlar sahna davomida ritmik suzish, aylanish va yengil masshtab o‘zgarishi bilan jonlanadi. Ikkinchi — fakt e’loni sahnasida metall romli, emissiv konturli, skan-chiziqli 3D smart LED ekran paydo bo‘ladi; uning matn panelida yorug‘lik gradienti va harakatlanuvchi skan aks etadi.
-
-### QF 0.16.5 — kuchaytirilgan WebGL va yagona ma’lumot kartasi
-
-WebGL ko‘rinishidagi muammo qatlamlar ustma-ustligi sababli yuzaga kelgan: to‘liq ekranli 2D fon WebGL obyektlarini berkitgan. Endi fon, shaffof WebGL va matn uchta mustaqil qatlamda ishlaydi. 3D obyektlar kattalashtirildi, kamera yaqinlashtirildi va harakat amplitudasi kuchaytirildi. Ma’lumotlar uchun bitta karta ishlatiladi: Tasnif, Manba, Dalil va Tekshiruv qiymatlari tegishli sahna boshlanganda kartaning ichida shtamp uslubida ochiladi. NEX brend outro 5,2 soniyalik alohida yakun bo‘lib qoladi. Haqiqiy Android/WebGL ko‘rinishi hali qurilmada sinovdan o‘tkazilishi kerak.
-
-### QF 0.16.4 — NEX outro va manba/tekshiruv shtamplari
-
-NEX outro 5,2 soniyalik suyuq metall oqimidan keyin NEX yozuvi, orbital halqa va brend shiori bilan yakunlanadi. Manba va tekshiruv paneli video birinchi kadridan boshlab barcha asosiy sahnalarda ixcham yuqori qatlam sifatida yuradi. Har bir sahna yakunida uning mazmuniga mos tasnif, manba, dalil yoki tekshiruv holati shtamp/muhr uslubida animatsiya bilan chiqadi. Matnlar faqat forma maydonlaridan olinadi; avtomatik fan/obyekt yorliqlari qaytarilmadi. O‘zgarish faqat QF moduliga tegishli.
-
-### QF 0.16.3 — faqat ssenariy matni
-
-Videodagi barcha ssenariydan tashqari yozuvlar olib tashlandi. 3D mavzu yorliqlari (masalan, astronomiya tanlanganda chiqadigan «YER» yoki boshqa obyekt nomlari), sahna teglari, «01/05» kabi indekslar, manba/tekshiruv kartasi va outrodagi NEX/slogan matnlari video qatlamida chiqarilmaydi. Mavzu nomi 3D obyektga avtomatik yozuv qo‘shmaydi: Mars haqidagi faktga «YER» kabi noto‘g‘ri yorliq chiqmaydi. Videoda faqat foydalanuvchi tayyorlagan ssenariy matni qoladi; outro esa matnsiz vizual yakun sifatida saqlanadi. O‘zgarish faqat QF moduliga tegishli.
-
-### QF 0.16.2 — mobil studiya va yozuv boshqaruvi
-
-QF ekran yozish oynasidagi boshqaruvlar TA etalonidagi xatti-harakatga mos: yozuv boshlanganda va kadrga tegilganda tugmalar 1,8 soniya ko‘rinadi, so‘ng yashirinadi; boshqaruv tugmasi bosilganda ko‘rinish muddati yangilanadi. Mobil studiya 700 px va undan kichik ekranlarda vertikal oqimga o‘tadi: 9:16 preview ixchamlashtiriladi, sozlamalar to‘liq kenglikda ochiladi, bosish maydonlari kattalashtiriladi, forma shriftlari mobil brauzerga moslanadi va kichik ekranlar uchun alohida zichlik sozlamalari qo‘llanadi. Bu o‘zgarishlar faqat QF moduliga tegishli; TA va FM fayllari o‘zgartirilmaydi.
-
-### QF Liquid Metal va NEX outro (0.15.4)
-
-QF Reels sahnalari suyuq metallik fon, xrom-kumush yorug‘lik oqimlari va mavzuga mos 3D obyektlar bilan kompozitsiyalanadi. Video yakuni matnsiz metallik vizual outro bilan beriladi; ssenariydan tashqari yozuvlar chiqarilmaydi.
+- QF dashboardda ko‘rsatilmaydi va faol navigatsiyada ishlatilmaydi.
+- `qiziqarli-fakt/` hamda `versions/QF/` faol manzil sifatida mavjud emas.
+- Arxivdagi kod PA tomonidan chaqirilmaydi; PA mustaqil HTML/CSS/JavaScript modulidir.
+- QF tarixiy versiya qaydlari va eski kontent rejalari o‘tmishdagi ishlar sifatida qoladi; ular amaldagi mahsulot holatini anglatmaydi.
 
 ## 5. PA — Postulat va aksioma
 
-PA — falsafiy tamoyillar, ilmiy aksiomalar, postulatlar va ularning amaliy qo‘llanishini yorituvchi mustaqil Reels studiyasi. U QF modulining yetti bosqichli ish oqimi, 9:16 WebGL preview, 1080×1920 ekran yozish qatlami, besh sahnali timeline, rang/vizual/animatsiya tanlovlari va yagona 5,2 soniyalik NEX outro mexanizmini asos qilib oladi. QF’ga xos fakt tasnifi, tekshiruv holati va fan-mavzu obyektlari PA mazmuniga moslashtirildi.
+PA — falsafiy tamoyillar, ilmiy aksiomalar, postulatlar va ularning amaliy qo‘llanishini yorituvchi mustaqil Reels studiyasi. U 9:16 WebGL preview, 1080×1920 ekran yozish qatlami, besh sahnali timeline va NEX outro bilan mustaqil ishlaydi. PA’da fakt tekshiruvi o‘rniga tamoyil/aksioma turi, bilim sohasi, nazariy asos, qo‘llanish doirasi va cheklov ishlatiladi. QF arxiviga runtime bog‘liqlik mavjud emas.
 
 ### PA ma’lumot modeli
 - Tushuncha turi: Falsafiy tamoyil, Ilmiy aksioma, Ilmiy postulat, Mantiqiy qonun yoki Nazariy tamoyil.
@@ -117,7 +90,7 @@ PA — falsafiy tamoyillar, ilmiy aksiomalar, postulatlar va ularning amaliy qo�
 - Aksioma va postulatlar muayyan formal tizim yoki nazariya doirasida tushuntiriladi; falsafiy tamoyillar empirik qonun sifatida ko‘rsatilmaydi.
 - Audio, musiqa va yakuniy montaj tashqi ilovada; NEX outro o‘zgarmaydi.
 
-**PA versiyasi:** 0.1.0. QF manba papkasi arxiv/oldingi modul sifatida saqlanadi; dashboarddagi faol modul PA manziliga yo‘naltiriladi.
+**PA versiyasi:** 0.3.0. PA — faol modul; QF kodi `archive/QF-legacy/` ichida tarixiy arxiv sifatida saqlanadi.
 
 ## 6. MI — Maxsus iboralar
 
@@ -154,12 +127,12 @@ https://parviz1999-yg.github.io/NEX/
 
 ## 10. Asosiy tamoyil
 
-**TA — o‘zgarmas etalon. FM, QF va MI — TA tajribasidan foydalanadigan, lekin undan mustaqil ishlaydigan modullar.** Barcha o‘zgarishlar foydalanuvchi ruxsati va modullar izolyatsiyasi asosida bajariladi.
+**TA — o‘zgarmas etalon. FM, PA va MI — TA tajribasidan foydalanadigan, lekin undan mustaqil ishlaydigan faol modullar.** Barcha o‘zgarishlar foydalanuvchi ruxsati va modullar izolyatsiyasi asosida bajariladi.
 
 
 ## 11. Ikki darajali versiya tizimi
 
-NEX umumiy platforma versiyasi va to‘rtta studiyaning mustaqil versiyalari bilan yuritiladi. Har bir darajaning o‘z VERSION va CHANGELOG fayli bor.
+NEX umumiy platforma versiyasi va to‘rtta faol studiyaning mustaqil versiyalari bilan yuritiladi. Har bir darajaning o‘z VERSION va CHANGELOG fayli bor.
 
 ### 11.1. Umumiy NEX versiyasi
 - `VERSION` — butun platformaning yagona umumiy versiyasi.
@@ -170,7 +143,7 @@ NEX umumiy platforma versiyasi va to‘rtta studiyaning mustaqil versiyalari bil
 Har bir studiyaning versiyasi va tarixi `versions/` papkasida alohida saqlanadi:
 - `versions/TA/VERSION` va `versions/TA/CHANGELOG.md`
 - `versions/FM/VERSION` va `versions/FM/CHANGELOG.md`
-- `versions/QF/VERSION` va `versions/QF/CHANGELOG.md`
+- `versions/PA/VERSION` va `versions/PA/CHANGELOG.md`
 - `versions/MI/VERSION` va `versions/MI/CHANGELOG.md`
 
 Modul mustaqil yangilansa, faqat o‘sha modulning versiyasi va CHANGELOG’i yangilanadi. Bir nechta modul yoki umumiy platforma ham o‘zgarsa, tegishli barcha versiyalar alohida oshiriladi.
