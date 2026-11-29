@@ -1,3 +1,8 @@
+## 0.3.0 — Version/cache alignment (2026-11-29)
+
+- PA JavaScript cache-buster `app.js?v=0.3.0` bilan modulning `VERSION`, CSS va interfeys versiyasiga moslandi.
+- Funksional kod va modul versiyasi o‘zgartirilmadi; bu faqat eskirgan brauzer keshini chetlab o‘tish va versiya belgilashni birxillashtirish tuzatishidir.
+
 ## 0.2.9 — Unified mobile interface
 
 - Yagona mobil interfeys: to‘q ko‘k gradient, moviy konturlar, yumaloq panellar, bir xil tugma va maydon uslubi. PA mazmuniy funksiyalari saqlandi.

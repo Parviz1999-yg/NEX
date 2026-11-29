@@ -1,3 +1,8 @@
+## 0.10.2 — Version/cache alignment (2026-11-29)
+
+- FM JavaScript cache-buster `app.js?v=0.10.2` bilan modulning `VERSION` va interfeys versiyasiga moslandi; CSS allaqachon `0.10.2` edi.
+- Funksional kod va modul versiyasi o‘zgartirilmadi; bu faqat eskirgan brauzer keshini chetlab o‘tish va versiya belgilashni birxillashtirish tuzatishidir.
+
 ## 0.10.1 — Unified mobile interface
 
 - Yagona mobil interfeys: to‘q ko‘k gradient, moviy konturlar, yumaloq panellar, bir xil tugma va maydon uslubi. FM mazmuniy funksiyalari saqlandi.

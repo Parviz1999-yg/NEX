@@ -1,3 +1,11 @@
+## 2026-11-29 — Global va faol studiyalar versiya/kesh mosligi
+
+- Bosh sahifadagi versiya belgisi umumiy `VERSION` faylidagi `0.10.5` qiymatiga moslandi.
+- Dashboard CSS cache-buster `0.10.5` ga moslandi.
+- FM JavaScript cache-buster `0.10.2`, PA JavaScript cache-buster `0.3.0` qilib tuzatildi.
+- MI ko‘rinadigan versiya belgisi `0.15.2` ga yangilandi; uning CSS/JS cache-busterlari allaqachon mos edi.
+- TA fayllari ataylab o‘zgartirilmadi. Modul versiyalari oshirilmadi, chunki bu reliz funksiyasi emas, cache/metadata muvofiqligi tuzatishidir.
+
 ## 2026-11-29 — MI 0.14.1 cache fix
 
 - MI sahifasidagi CSS/JS cache-busting versiyalari 0.14.1 ga birxillashtirildi; JavaScript uchun qolib ketgan 0.13.0 havolasi tuzatildi.
