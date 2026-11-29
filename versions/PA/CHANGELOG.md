@@ -59,3 +59,9 @@
 - Faktga xos obyektlar o‘rniga abstrakt mantiqiy/geometrik 3D kompozitsiyalar qo‘llandi.
 - NEX vizual identifikatsiyasi, 9:16 preview, yozuv rejimi va 5,2 soniyalik NEX outro saqlandi.
 - Statik kod tekshiruvi va haqiqiy qurilma sinovlari alohida bajarilishi kerak.
+
+
+## 0.3.0 — Yagona NEX vizual standarti
+- TA mobil studiyasi skrinshotidagi to‘q ko‘k fon, moviy kontur, yumaloq panellar va yorqin gradient boshqaruv elementlari umumiy dizayn standarti sifatida ulandi.
+- Umumiy tema `assets/css/studio-theme.css` faylidan yuklanadi; modul bosqichlari, matnlari va funksional mantiqi saqlandi.
+- Mobil ekranlarda panellar, boshqaruv elementlari va tugmalar uchun bir xil kontrast va o‘lcham qoidalari qo‘llandi.
