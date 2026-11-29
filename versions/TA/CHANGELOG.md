@@ -34,3 +34,9 @@
 
 - Amaldagi mustaqil TA nusxasining boshlang‘ich versiyasi. Ichki kod va interfeys o‘zgartirilmagan.
 - Ushbu boshlang‘ich qayd oldingi umumiy CHANGELOG tarixidan ko‘chirilgan to‘liq modul tarixini anglatmaydi; keyingi modulga tegishli o‘zgarishlar shu faylda alohida qayd etiladi.
+
+
+## 0.10.6 — Yagona NEX vizual standarti
+- TA mobil studiyasi skrinshotidagi to‘q ko‘k fon, moviy kontur, yumaloq panellar va yorqin gradient boshqaruv elementlari umumiy dizayn standarti sifatida ulandi.
+- Umumiy tema alohida `assets/css/studio-theme.css` faylidan yuklanadi; modulning bosqichlari, matnlari va funksional mantiqi o‘zgartirilmadi.
+- Mobil ekranlarda boshqaruv elementlari, panellar va tugmalar uchun yagona o‘lcham hamda kontrast qoidalari qo‘llandi.
