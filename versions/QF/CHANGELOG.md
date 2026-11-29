@@ -1,3 +1,9 @@
+## [0.16.8] — 2026-11-29
+
+- Fakt formasi, ssenariy, tanlangan vizual sozlamalar, besh sahna matni va davomiyligi sahifa yangilanganda sessiya doirasida tiklanadi.
+- «Yangi Reels» tasdiqlangandagina joriy ishni tozalaydi; alohida «Anketani tozalash» amali olib tashlandi.
+- Studio sahifasida qayta yuklangandan so‘ng 3D ko‘rinish qayta ishga tushiriladi.
+
 ## [0.16.7] — 2026-11-22
 
 - Fakt ma’lumotlari kartasida qiymatlar endi muhr bosilishi boshlanmaguncha yashiriladi. Muhrlanish vaqtida qiymat animatsiya bilan ochiladi; yorliq va muhr kutilayotgan holati saqlanadi.
