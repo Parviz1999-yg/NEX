@@ -22,7 +22,7 @@ NEX to‘rtta asosiy moduldan tashkil topadi. Har bir modul o‘z interfeysi, is
 | **TA** | Tavsiya akkaunt | **0.10.4 — ANKETA MAYDONLARI TOZALANGAN** |
 | **FM** | Foydali manba | **0.9.9 — QIDIRUV YO‘RIQNOMASI SAQLANGAN** |
 | **PA** | Postulat va aksioma | **0.1.0 — BIRINCHI MUSTAQIL VERSIYA** |
-| **MI** | Maxsus iboralar | **0.12.0 — 7 BOSQICHLI STUDIYA, MANUAL HOOK** |
+| **MI** | Maxsus iboralar | **0.13.0 — STUDIYA INTERFEYSI + LIQUID METAL OUTRO** |
 
 ## 1. TA — Tavsiya akkaunt: himoyalangan etalon
 
