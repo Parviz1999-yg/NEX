@@ -870,5 +870,5 @@ Suhbatdagi buyruqlar quyidagicha talqin qilinadi:
 
 ## 0.10.5 — Unified Studio Theme
 - TA mobil studiyasi skrinshoti NEX studiyalarining yagona interfeys standarti sifatida joriy qilindi.
-- TA, FM, PA, MI va QF sahifalari `assets/css/studio-theme.css` orqali umumiy rang, panel, tugma, navigatsiya va mobil moslashuv qoidalarini ulashadi.
+- TA, FM, PA va MI sahifalari `assets/css/studio-theme.css` orqali umumiy rang, panel, tugma, navigatsiya va mobil moslashuv qoidalarini ulashadi.
 - Modullarning o‘ziga xos bosqichlari, kontent modeli va JavaScript funksiyalari saqlanadi.
