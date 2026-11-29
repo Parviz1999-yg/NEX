@@ -85,3 +85,10 @@
 - MI uchun maxsus 6 sahna + NEX Liquid Metal outro tarkibi va MI matn/3D renderer saqlandi.
 - Sahna matni va davomiyligini qo‘llash hodisasidagi noto‘g‘ri selector tuzatildi; progress va faol sahna holati sinxronlashtirildi.
 - Android ekran yozish rejimida preview markaziy 9:16 kadrga ajratildi.
+
+
+## 0.14.6 — TA uslubidagi pauza va studiyaga qaytish
+- Ekran yozish rejimida preview ustida alohida pauza/davom ettirish tugmasi ko‘rsatiladi.
+- «Studiyaga qaytish» tugmasi TA’dagi kabi yozuv rejimidan xavfsiz chiqadi va rolikni pauzaga qo‘yadi.
+- Oddiy studiya ijrosi va ekran yozish rejimi bitta playback holatini sinxron boshqaradi.
+- Rolik davomiyligiga 30 soniyalik qat’iy limit qo‘yilmagan; har bir sahna 1,5–9 soniya oralig‘ida sozlanadi, NEX outro 5,2 soniya.
