@@ -1,8 +1,8 @@
 # NEX — Arxitektura va modul chegaralari
 
-**Versiya:** 0.10.2
-**QF moduli:** 0.16.5  
-**Holat:** mustaqil studiyalarga ajratishning birinchi arxitektura relizi.
+**Versiya:** 0.10.5  
+**Faol studiyalar:** TA, FM, PA, MI  
+**Holat:** to‘rtta mustaqil faol modul; QF tarixiy arxivda.
 
 ## 1. Umumiy tuzilma
 
@@ -11,15 +11,13 @@
     ├── assets/css/dashboard.css
     ├── tavsiya-akkaunt/
     ├── foydali-manba/
-    ├── qiziqarli-fakt/
-    │   ├── index.html
-    │   ├── style.css
-    │   └── app.js
+    ├── postulat-aksioma/
     ├── maxsus-iboralar/
+    ├── archive/QF-legacy/ (faqat tarixiy manba)
     └── versions/
         ├── TA/{VERSION,CHANGELOG.md}
         ├── FM/{VERSION,CHANGELOG.md}
-        ├── QF/{VERSION,CHANGELOG.md}
+        ├── PA/{VERSION,CHANGELOG.md}
         └── MI/{VERSION,CHANGELOG.md}
 
 ## 2. Arxitektura qoidalari
@@ -43,89 +41,34 @@
 
 - TA alohida tavsiya-akkaunt/ manzilida ishlaydi.
 - TA ning ichki formasi, besh sahnali oqimi, ssenariy yaratish va render kodi alohida nusxada saqlanadi.
-- TA fayllariga QF ishlari davomida o‘zgartirish kiritilmaydi.
+- TA fayllariga boshqa modullar ustidagi ishlar davomida o‘zgartirish kiritilmaydi.
 
 ## 4. FM chegarasi
 
 - Mavjud foydali-manba/ moduli joyida qoldirilgan va himoyalangan.
 - FM fayllariga QF ishlari davomida o‘zgartirish kiritilmaydi.
 
-## 5. QF — Qiziqarli fakt
+## 5. PA — Postulat va aksioma
+
+PA faol va mustaqil Reels studiyasidir. Uning mazmun modeli falsafiy tamoyil, ilmiy aksioma, ilmiy postulat va mantiqiy qonunlarni tegishli bilim sohasi hamda nazariy tizim kontekstida tushuntiradi.
 
 ### Ma’lumot modeli
-Fakt tasnifi:
-- Ilmiy fakt
-- Postulat (isbotsiz qabul qilinadigan)
-- 100 foiz ishonchli
-- Tekshiruvda
+- Tushuncha turi, bilim sohasi, nomi, manbasi, mazmuni va nazariy asosi alohida saqlanadi.
+- Qo‘llanish doirasi va cheklovlar mustaqil izohlanadi; falsafiy tamoyillar empirik qonun yoki isbotlangan ilmiy fakt sifatida ko‘rsatilmaydi.
+- Aksioma va postulatlar faqat tegishli formal tizim yoki nazariya doirasida izohlanadi.
 
-Fan sohasi tasnifdan mustaqil. Manba nomi, dalil/izoh va tekshiruv qaydi alohida maydonlarda saqlanadi. Manba URL/HTTPS maydoni va havola validatsiyasi mavjud emas.
+### Reels ishlab chiqarish oqimi
+- Yetti bosqichli studiya oqimi: tamoyil ma’lumotlari, ssenariy, bayon uslubi, vizual til, animatsiya sozlamalari va NEX Reels Studio.
+- Besh sahna: HOOK → TAMOYIL → MA’NO → QO‘LLANISH → CHEGARA VA XULOSA.
+- 9:16 preview, sahna timeline’i, sahna matni/davomiyligi boshqaruvi va telefon ekran yozuvi ishlatiladi; ichki MP4 eksporti yo‘q.
+- 3D sahnalar mavzuga mos abstrakt geometriya, mantiqiy bog‘lanish va sabab-oqibat kompozitsiyalaridan foydalanadi.
+- Audio, musiqa va yakuniy montaj tashqi ilovalarda bajariladi.
 
-### Reels ishlab chiqarish arxitekturasi — FM modelining QF’ga moslashtirilgan nusxasi
-- QF yetti bosqichli sahifalararo oqimdan foydalanadi: 1) fakt ma’lumotlari, 2) besh qismli ssenariy, 3) bayon uslubi, 4) vizual til, 5) rang palitrasi, 6) animatsiya, 7) NEX Reels Studio.
-- Har bir bosqich alohida sahifa; foydalanuvchi oldingi/keyingi tugmalari bilan o‘tadi.
-- Reels Studio’da chap boshqaruv paneli, o‘ng tomonda 9:16 jonli preview, pastda vaqt chizig‘i va besh sahna tanlagichi mavjud.
-- Ssenariy matnlari HOOK → FAKT E’LONI → MAZMUN → HOLAT → YAKUN tartibida alohida sahnalarda ketma-ket ko‘rsatiladi. Matn satrlari sahna davomida bosqichma-bosqich animatsiya bilan paydo bo‘ladi.
-- Har bir sahna davomiyligi alohida sozlanadi; rolikni ko‘rish, pauza/davom ettirish va boshidan qayta boshlash mumkin.
-- Ekran yozish rejimi 1080×1920 WebGL va matn qatlamlarini ko‘rsatadi; foydalanuvchi telefonning o‘z ekran yozish funksiyasi bilan yozib oladi. Bu browser ichidagi MP4 eksport emas.
-- Fakt fan sohasi va matn kalit so‘zlariga mos 3D obyektlar saqlanadi.
-- HTTPS/manba URL maydoni va URL validatsiyasi mavjud emas; manba nomi, dalil va tekshiruv qaydi saqlanadi.
-- Ovoz va musiqa tashqi ilovalarda qo‘shiladi; audio montaj va yakuniy birlashtirish ham tashqi ilovada bajariladi.
-
-### 01 — Fakt ma’lumotlari formasi
-- Fakt tasnifi, fan sohasi, sarlavha, manba nomi, dalil/tekshiruv izohi va tekshiruv holati bitta `source-fields` konteynerida turadi.
-- `source-fields` CSS’i select, input va textarea elementlarini bir xil o‘lcham, padding, chegara va fokus holati bilan boshqaradi.
-- Bu QF ichidagi forma tuzilmasi; TA va FM kodlari bilan umumiy bog‘liqlik qo‘shilmaydi.
-
-### Ssenariy
-1. HOOK
-2. FAKT E’LONI
-3. MAZMUNI
-4. HOLATI
-5. FIKR SO‘RASH yoki CHORLOV
-
-### 3D vizualizatsiya
-- QF 0.11.0 da Three.js 0.180.0 dinamik CDN importi asosida haqiqiy WebGL renderer qo‘shildi.
-- QF 0.12.0 da fakt sarlavhasi, e’lon, mazmun va dalildagi kalit iboralarga tayangan deterministik sahna profillari qo‘shildi. Masalan, qora tuynuk, Oy, Quyosh, DNK, H₂O, magnit, Misr piramidasi va aylana uchun maxsus kompozitsiyalar mavjud.
-- Kamera ko‘rinishi, animatsiya tezligi, pauza/davom ettirish va besh ssenariy bosqichiga bog‘langan kamera urg‘usi boshqariladi.
-- QF 0.14.0 da FM uslubidagi 9:16 jonli preview, besh sahnali Reels timeline, sahna matnini tahrirlash va har bir sahna davomiyligini alohida sozlash qo‘shildi.
-- Har bir sahnadagi matn satrlari animatsiya bilan birma-bir paydo bo‘ladi; sahnalar HOOK’dan YAKUN’gacha avtomatik ketma-ket almashadi.
-- 1080×1920 yozuv overlay’i telefon ekran yozuvi bilan olinadi. Bu ichki MP4 eksport emas; audio va yakuniy audio-video montaj tashqi ilovada bajariladi.
-- Ushbu kalit so‘z qoidalari AI semantik tahlili emas; noma’lum yoki aniqlanmagan faktlar fan sohasi bo‘yicha bazaviy sahnadan foydalanadi.
-- Ovoz yozish, musiqa yaratish/tanlash, audio montaj va yakuniy audio-video birlashtirish QF ichida bajarilmaydi; ovoz, musiqa va yakuniy montaj tashqi ilovalarda tayyorlanadi. Vizual rolik 1080×1920 ekran yozish oynasi orqali yozib olinadi.
-- Mobil/desktop jonli WebGL sinovi hali real qurilmalarda tasdiqlanishi kerak.
-- Fan sohasi bo‘yicha boshlang‘ich sahna kompozitsiyalari: Fizika, Biologiya, Tarix, Matematika, Astronomiya, Kimyo, Geografiya, Texnologiya va Psixologiya.
-- Renderer canvas o‘lchamini konteynerga moslaydi va sahnani avtomatik aylantiradi.
-- Kalit so‘zga asoslangan ayrim fakt profillari mavjud, lekin bu umumiy semantik tahlil yoki erkin faktlar uchun avtomatik 3D model generatsiyasi emas.
-- Mobil qurilmalarda WebGL, CDN mavjudligi va sahna ishlashi real brauzerda tekshirilishi shart.
-
-### QF 0.16.5: WebGL va video kompozitsiyasi
-
-- Video qatlamlari qat’iy tartibda: 2D fon canvas → alpha shaffof WebGL canvas → 2D matn/ma’lumot canvas.
-- WebGL sahnasi fonni o‘zi bo‘yamaydi; shaffof render orqali 2D fon ustida ko‘rinadi.
-- Ma’lumot kartasi bitta: Tasnif, Manba, Dalil va Tekshiruv qiymatlari tegishli sahna boshida shtamp ko‘rinishida ochiladi.
-- NEX outro paytida 3D sahna yashiriladi, metallik yakun va NEX brend qatlamlari ko‘rsatiladi.
-
-### 3D sahna harakati va fakt e’loni displeyi
-- Reels ichki matn qatlamida sahna nomlari va texnik indekslar chizilmaydi; ular faqat studiya boshqaruv interfeysida qoladi.
-- 3D obyektlar tanlangan harakat uslubiga mos ritmik aylanish, suzish va masshtab animatsiyasini bajaradi.
-- Fakt e’loni sahnasida metall romli, yoritilgan chetli, skan-chiziqli 3D smart LED displey ishlatiladi; Canvas qatlamida chuqur rangli panel, grid va yorug‘lik skani kompozitsiyasi chiziladi.
-
-### Liquid Metal fon va NEX outro
-- Har bir QF Reels sahnasida animatsiyalanuvchi xrom-kumush gradient, suyuq metall yorug‘lik oqimlari va vignette fon sifatida ishlatiladi.
-- Fakt e’loni displeyining korpusi xrom-metal materialda; ekran qora-ko‘k, konturi sovuq oq emissiv.
-- Umumiy video yakunida 5,2 soniya ajratilgan NEX outro: suyuq metall wipe, metallik NEX yozuvi, orbital halqa va brend shiori. QF 0.16.4 da brend yakuni qaytarildi.
-- Manba/tekshiruv paneli asosiy video boshidan barcha sahnalarda ixcham ko‘rinadi; har sahna oxirida tasnif, manba, dalil yoki tekshiruv holati muhr uslubidagi animatsion shtamp bilan beriladi.
-- Hook va 01/05 texnik indekslari faqat studiya interfeysida; Reels kadrlarida ko‘rsatilmaydi.
-
-### Audio chegarasi
-- Ovoz yozish, musiqa yaratish/tanlash, audio montaj va yakuniy Reels eksporti QF doirasiga kiritilmaydi; bular tashqi ilovalarda bajariladi.
-
-### Epistemik talablar
-- Postulat empirik isbotlangan fakt sifatida ko‘rsatilmaydi.
-- “Tekshiruvda” ma’lumoti tasdiqlangan xulosa sifatida bayon qilinmaydi.
-- “100 foiz ishonchli” mutlaq haqiqat kafolati emas; manba va dalil ko‘rsatilishi kerak.
-- Kelajakdagi ma’lumotlar modelida fakt turi va verifikatsiya holati alohida maydonlar bo‘lishi ma’qul.
+### Modul chegarasi
+- PA o‘zining HTML, CSS va JavaScript fayllari bilan mustaqil ishlaydi.
+- Eski QF kodi `archive/QF-legacy/` ichida tarixiy nusxa sifatida saqlanadi va PA tomonidan runtime’da chaqirilmaydi.
+- Faol loyihada `qiziqarli-fakt/` yoki `versions/QF/` manzillari ishlatilmaydi.
+- Amaldagi PA versiyasi `versions/PA/VERSION` faylida yuritiladi.
 
 ## 6. MI — Maxsus iboralar
 
@@ -133,9 +76,9 @@ Fan sohasi tasnifdan mustaqil. Manba nomi, dalil/izoh va tekshiruv qaydi alohida
 
 MI — aforizm, mualliflik iborasi, hayotiy fikr, falsafiy jumla va qisqa mazmunli ifodalarni tipografik hikoya asosida 9:16 Reels ko‘rinishiga aylantiradigan mustaqil studiya. MI postulat/aksiomalarni ilmiy-nazariy tizim sifatida tahlil qiladigan PA o‘rnini bosmaydi; MI markazida iboraning ifodasi, talqini va hissiy ta’siri turadi.
 
-- MI o‘zining HTML, CSS va JavaScript fayllariga ega; TA/FM/QF/PA kodidan runtime bog‘liqlik olmaydi.
+- MI o‘zining HTML, CSS va JavaScript fayllariga ega; TA/FM/PA kodidan runtime bog‘liqlik olmaydi.
 - TA va FM himoyalangan; ularga o‘zgartirish kiritilmaydi.
-- QF tarixiy/arxiv modulidir. MI uning faktga xos semantikasi yoki obyektlarini ishlatmaydi.
+- QF manba kodi `archive/QF-legacy/` ichida arxivlangan. MI uning faktga xos semantikasi yoki obyektlarini ishlatmaydi.
 - NEX outro vizual tamoyili mustaqil implementatsiya qilinadi; boshqa modulning kodini bevosita import qilish yoki o‘zgartirish mumkin emas.
 - Audio yozish, musiqa yaratish/tanlash va yakuniy audio-video montaj tashqi ilovalarda bajariladi.
 - Reels 1080×1920 (9:16) kompozitsiyada ko‘rsatiladi; foydalanuvchi telefon ekran yozuvini ishlatadi. Ichki MP4 eksporti arxitektura doirasiga kirmaydi.
@@ -220,7 +163,7 @@ MI birinchi to‘liq relizga tayyor deb hisoblanishi uchun:
 6. NEX outro besh asosiy sahnadan keyin bir marta ijro etiladi.
 7. 9:16 ekran yozish rejimi mobil qurilmada moslashadi; audio tashqi ilovada qoladi.
 8. Sahifa yangilanganda joriy sessiya tiklanadi; «Yangi Reels» faqat tasdiqdan keyin tozalaydi.
-9. MI o‘zgarishlari TA/FM/QF/PA fayllariga ta’sir qilmaydi.
+9. MI o‘zgarishlari TA/FM/PA fayllariga ta’sir qilmaydi.
 10. Android mobil brauzer va desktop brauzerda real runtime sinovidan o‘tadi.
 
 ### 6.10. Hozirgi holat
