@@ -1,9 +1,21 @@
+# MI — Maxsus iboralar o‘zgarishlar tarixi
+
+## [0.11.0] — 2026-11-29
+
+- MI besh bosqichli mustaqil Reels studiyasiga aylantirildi.
+- Muallif profili kengaytirildi: ism, yillar, faoliyat sohasi, mamlakat/davr, tarjimayi hol, asarlar va mualliflik holati.
+- Ssenariy olti sahnaga o‘tkazildi: HOOK, IBORA, MUALLIF, MA’NO, KONTEKST, YAKUN.
+- Kategoriya va matn signallari asosida besh deterministik vizual profildan biri tanlanadi; tanlov sababi ko‘rsatiladi.
+- 9:16 jonli preview, Canvas tipografik qatlam, Three.js shaffof WebGL metall dekor va 2D fallback qo‘shildi.
+- Olti sahnali timeline, matn/davomiylik tahriri, ijro/pauza/qayta boshlash va 5,2 soniyalik NEX outro qo‘shildi.
+- Sessiya tiklash va tasdiqlanadigan «Yangi Reels» oqimi saqlandi.
+- Ichki MP4 eksporti va audio montaj qo‘shilmadi; telefon ekran yozuvi va tashqi audio montaj ishlatiladi.
+- Real qurilma sinovi hali bajarilmagan.
+
 ## [0.10.1] — 2026-11-29
 
 - Iboraning maydonlari va yig‘ilgan matn sahifa yangilanganda brauzer sessiyasi ichida tiklanadi.
 - «Yangi Reels» tasdiqlangandagina joriy ma’lumotlarni tozalaydi; tasdiq bekor qilinsa, ish saqlanadi.
-
-# MI — Maxsus iboralar o‘zgarishlar tarixi
 
 ## [0.10.0] — 2026-11-22 (boshlang‘ich qayd)
 
