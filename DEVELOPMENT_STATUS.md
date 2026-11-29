@@ -1,3 +1,12 @@
+## 2026-11-29 — QF arxivga ajratildi
+
+- [x] QF’ning `app.js`, `index.html`, `style.css` manba fayllari `archive/QF-legacy/` ichiga ko‘chirildi.
+- [x] QF’ning eski `VERSION` va `CHANGELOG.md` fayllari arxivlandi.
+- [x] Faol `qiziqarli-fakt/` va `versions/QF/` papkalari olib tashlandi.
+- [x] README va arxitektura hujjatlarida faol modullar TA, FM, PA va MI sifatida belgilandi.
+- [x] TA, FM, PA va MI dastur kodlariga ushbu arxivlash ishida o‘zgartirish kiritilmadi.
+- [ ] GitHub Pages deploy holati va Android qurilmadagi vizual sinov alohida tekshirilishi kerak.
+
 ## QF 0.16.5 — 2026-11-22
 - [x] 2D fon, shaffof WebGL va matn qatlamlari uch qatlamli kompozitsiyaga ajratildi.
 - [x] 3D obyekt masshtabi, kamera yaqinligi va sahna harakatlari kuchaytirildi.
