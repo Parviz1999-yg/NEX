@@ -1,6 +1,6 @@
 # NEX — Arxitektura va modul chegaralari
 
-**Versiya:** 0.10.0
+**Versiya:** 0.10.1
 **QF moduli:** 0.16.5  
 **Holat:** mustaqil studiyalarga ajratishning birinchi arxitektura relizi.
 
