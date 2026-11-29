@@ -154,7 +154,7 @@
 .live-dot{font-size:9px;color:#9be8c3;letter-spacing:.1em}
 .bottom-actions .primary-btn,.bottom-actions .secondary-btn{width:auto;flex:1}
 
-/* PA 0.2.6 — fon, shaffof WebGL va xrom material tuslari */
+/* PA 0.2.7 — fon, shaffof WebGL va xrom material tuslari */
 #reelBgCanvas,#recordBgCanvas{z-index:0;pointer-events:none;opacity:.55}
 #reel3D,#record3D{z-index:1;background:transparent}
 #reelCanvas,#recordCanvas{z-index:2;pointer-events:none;background:transparent}
