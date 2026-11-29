@@ -1,3 +1,14 @@
+## 0.15.0 — TA darajasidagi sahna boshqaruvi va 3D barqarorligi
+
+- Three.js animatsiyasi endi har bir sahna uchun alohida kamera, obyekt joylashuvi, masshtab va orbit harakatiga ega; oltita sahna vizual jihatdan aniqroq farqlanadi.
+- Animatsiya vaqti real playback vaqtiga bog‘landi: pauza bosilganda 3D obyekt ham muzlaydi, davom ettirilganda ayni joyidan davom etadi.
+- Three.js renderer qayta yaratilganda eski geometriya/materiallar tozalanadi; eskirgan animatsiya sikllari va parallel render loop’lar to‘xtatildi.
+- Sahna almashganda matn, davomiylik boshqaruvi, faol timeline va preview bir vaqtda sinxronlanadi.
+- Sahna matni va davomiyligi tahrirlanganda o‘zgarish darhol qo‘llanadi; umumiy vaqt va timeline ham darhol yangilanadi.
+- Ekran yozish rejimiga kirilganda rolik avtomatik ijroga tushadi; pauza/davom ettirish va studiyaga qaytish bitta playback holatini boshqaradi.
+- MI’ning olti sahnali hikoya tuzilishi va 5,2 soniyalik NEX Liquid Metal outro saqlandi. TA kodi o‘zgartirilmadi.
+- JavaScript sintaksisi va statik funksional tekshiruvlar bajarildi; Android qurilmadagi vizual/WebGL sinovi hali alohida talab etiladi.
+
 ## 0.14.2 — Restore seven-stage wizard
 
 - Avvalgi sessiya yettinchi bosqichda saqlangan bo‘lsa ham, sahifa qayta ochilganda endi birinchi bosqich ko‘rsatiladi.
