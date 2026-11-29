@@ -154,3 +154,9 @@
 - QF’dagi mustaqil orbital/NEX ORIGINAL yakuni olib tashlandi.
 - FM’dagi ayni `drawMercuryOutro` va `drawFMOutroBrand` animatsiyalari QF’ga ko‘chirildi: pastdan suyuq xrom to‘lqini, markaziy NEX logotipi, orbital chiziq va “Fikr va imkoniyatlar makoni”.
 - FM manba fayllari o‘zgartirilmadi; QF outro oxirgi 5,2 soniyada ishlaydi.
+
+
+## 0.16.9 — Yagona NEX vizual standarti
+- TA mobil studiyasi skrinshotidagi to‘q ko‘k fon, moviy kontur, yumaloq panellar va yorqin gradient boshqaruv elementlari umumiy dizayn standarti sifatida ulandi.
+- Umumiy tema `assets/css/studio-theme.css` faylidan yuklanadi; modul bosqichlari, matnlari va funksional mantiqi saqlandi.
+- Mobil ekranlarda panellar, boshqaruv elementlari va tugmalar uchun bir xil kontrast va o‘lcham qoidalari qo‘llandi.
