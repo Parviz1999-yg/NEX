@@ -1,5 +1,13 @@
 # MI — Maxsus iboralar o‘zgarishlar tarixi
 
+## [0.11.1] — 2026-11-29
+
+- MI konsepsiyasi ibora-markazli qilindi: ibora sahnasi kattalashtirildi va davomiyligi uzaytirildi.
+- Muallif formasi qisqartirildi: ism va ixtiyoriy yillar, tarjimayi hol va asarlar maydonlari olib tashlandi.
+- Muallif sahnasi qisqa atributsiya ko‘rinishiga o‘tkazildi; muallifni kiritish majburiy emas.
+- Mazmun va kontekst ikkilamchi izohlovchi qatlam bo‘lib qoldi.
+
+
 ## [0.11.0] — 2026-11-29
 
 - MI besh bosqichli mustaqil Reels studiyasiga aylantirildi.
