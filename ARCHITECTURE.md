@@ -289,3 +289,8 @@ Ushbu band 6.2–6.10 dagi dastlabki besh sahnali konsepsiyani amalga oshirish u
 **Sessiya:** forma, sahnalar, profil va bosqich `sessionStorage` da modulga xos kalit bilan vaqtincha tiklanadi. «Yangi Reels» faqat tasdiqdan keyin MI sessiyasini tozalaydi.
 
 **Cheklov:** mualliflik holati foydalanuvchi kiritgan qiymat sifatida ko‘rsatiladi; MI internetdan manba qidirmaydi va iqtibosning tarixiy haqiqiyligini mustaqil tekshirmaydi. Real Android/desktop brauzer va WebGL sinovi hali bajarilishi kerak.
+
+
+### MI v0.11.1 — ibora-markazli tahrir
+
+MI da asosiy vizual va mazmuniy obyekt — ibora. Muallif ma’lumoti ikkilamchi va ixcham: ism hamda ixtiyoriy yashagan yillari; tarjimayi hol, kasb, mamlakat va asarlar maydonlari ishlatilmaydi. Muallif nomi majburiy emas. IBORA sahnasi 6,5 soniya va yirikroq tipografik urg‘u oladi; MUALLIF sahnasi 2,5 soniyalik qisqa atributsiya. MA’NO va KONTEKST iborani ochib beruvchi yordamchi sahnalardir.
