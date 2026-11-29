@@ -78,3 +78,10 @@
 - Sahna tanlash tugmalari endi tanlangan sahnaning vaqt nuqtasiga haqiqatan o‘tadi; outro tugmasi yakuniy 5,2 soniyaga o‘tkazadi.
 - Android ekran yozuvi uchun alohida to‘liq ekran rejimi qo‘shildi; video eksporti va audio yozuvi qo‘shilmadi.
 - JavaScript kesh versiyasi HTML bilan birxillashtirildi.
+
+
+## 0.14.5 — TA studiya shabloniga to‘liq port
+- Yakuniy sahifa TA studiyasidagi boshqaruv/preview ierarxiyasi, panel tartibi, sahna navigatsiyasi, vaqt indikatori va mobil joylashuv namunasi asosida qayta yig‘ildi.
+- MI uchun maxsus 6 sahna + NEX Liquid Metal outro tarkibi va MI matn/3D renderer saqlandi.
+- Sahna matni va davomiyligini qo‘llash hodisasidagi noto‘g‘ri selector tuzatildi; progress va faol sahna holati sinxronlashtirildi.
+- Android ekran yozish rejimida preview markaziy 9:16 kadrga ajratildi.
