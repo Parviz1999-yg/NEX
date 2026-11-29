@@ -1,3 +1,9 @@
+## [0.10.5] — 2026-11-29
+
+- Joriy Reels forma qiymatlari, ssenariy, sahna davomiyligi va tanlangan vizual sozlamalar sahifa yangilanganda shu brauzer sessiyasidan tiklanadi.
+- «Yangi Reels» amali tasdiqlangandagina joriy ish tozalanadi; tasdiq bekor qilinsa, ish saqlanadi.
+- Tavsiya akkauntning mavjud ssenariy, kartochka, 3D sahna va ekran yozuvi oqimi saqlandi.
+
 ## [0.10.4] — 2026-11-22
 
 - Foydalanilmayotgan akkaunt havolasi maydoni anketa va holat obyektidan olib tashlandi.
