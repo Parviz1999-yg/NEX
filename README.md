@@ -22,7 +22,7 @@ NEX to‘rtta asosiy moduldan tashkil topadi. Har bir modul o‘z interfeysi, is
 | **TA** | Tavsiya akkaunt | **0.10.4 — ANKETA MAYDONLARI TOZALANGAN** |
 | **FM** | Foydali manba | **0.9.9 — QIDIRUV YO‘RIQNOMASI SAQLANGAN** |
 | **PA** | Postulat va aksioma | **0.1.0 — BIRINCHI MUSTAQIL VERSIYA** |
-| **MI** | Maxsus iboralar | **0.11.0 — OLTI SAHNALI REELS STUDIYASI** |
+| **MI** | Maxsus iboralar | **0.12.0 — 7 BOSQICHLI STUDIYA, MANUAL HOOK** |
 
 ## 1. TA — Tavsiya akkaunt: himoyalangan etalon
 
@@ -121,7 +121,7 @@ PA — falsafiy tamoyillar, ilmiy aksiomalar, postulatlar va ularning amaliy qo�
 
 ## 6. MI — Maxsus iboralar
 
-MI v0.11.0 — olti sahnali tipografik Reels studiyasi. Muallif profili, avtomatik vizual profil, 9:16 jonli preview, sahna timeline’i va 5,2 soniyalik NEX outro mavjud. Three.js ishlamasa, 2D preview fallback ishlaydi. Audio tashqi ilovada, yozuv telefon ekran yozuvi orqali olinadi; ichki MP4 eksporti yo‘q. Real Android/desktop sinovi hali bajarilishi kerak.
+MI v0.12.0 — yetti bosqichli tipografik Reels studiyasi: ibora, qo‘lda yoziladigan HOOK, ssenariy, ohang, vizual yo‘nalish, rang palitrasi, animatsiya va yakuniy Studio. Standart vizual yo‘nalish Gibrid, animatsiya Aqlli avtomatik. Olti sahnali timeline, 9:16 jonli preview va 5,2 soniyalik NEX outro mavjud. Three.js ishlamasa, 2D preview fallback ishlaydi. Audio tashqi ilovada, yozuv telefon ekran yozuvi orqali olinadi; ichki MP4 eksporti yo‘q. Real Android/desktop sinovi hali bajarilishi kerak.
 
 ## 7. Texnik tuzilma
 
@@ -1255,3 +1255,8 @@ Suhbatdagi buyruqlar quyidagicha talqin qilinadi:
 ### 2026-11-29 — MI v0.11.0: birinchi to‘liq Reels studiyasi
 
 MI mustaqil ravishda besh bosqichli ish oqimi, muallif profili va olti sahnali ssenariy bilan yangilandi. Jonli 9:16 preview, qoidaviy avtomatik vizual profil, 2D Canvas tipografika, Three.js/WebGL dekor, sahna timeline’i, vaqt boshqaruvi va NEX outro qo‘shildi. Sessiya vaqtinchalik saqlanadi; «Yangi Reels» tasdiq bilan ishlaydi. O‘zgarishlar faqat MI fayllariga hamda loyiha hujjatlari/versiyalariga tegishli. TA va FM kodlari o‘zgartirilmadi. Real qurilma sinovi hali bajarilmagan.
+
+
+### 2026-11-29 — MI v0.12.0: studiya sozlamalari va yakuniy bosqich
+
+MI avvalgi studiyalar tartibiga mos yetti bosqichga ajratildi. HOOK endi avtomatik yozilmaydi: foydalanuvchi uni majburiy kiritadi, ssenariyni qayta yig‘ish ham uni o‘zgartirmaydi. Vizual yo‘nalish, rang palitrasi va animatsiya boshqaruvi qo‘shildi; Gibrid va Aqlli avtomatik standart holat. Yakuniy Studio tanlangan sozlamalar xulosasi, olti sahnali timeline, vaqt boshqaruvi va NEX outro bilan yakunlandi. O‘zgarish faqat MI hamda tegishli loyiha hujjatlari/versiyalariga tegishli; TA/FM/QF/PA kodlari o‘zgartirilmadi.
