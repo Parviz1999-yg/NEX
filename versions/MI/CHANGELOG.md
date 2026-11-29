@@ -1,3 +1,14 @@
+# MI Changelog
+
+## 0.15.1
+- Har bir ssenariy sahnasiga alohida davomiylik slayderi qo‘shildi; o‘zgarishlar darhol saqlanadi.
+- Yakuniy studiyadagi vaqt boshqaruvi sahna muharriri bilan ikki tomonlama sinxronlandi.
+- Sahna tanlash tugmalarida har bir sahnaning davomiyligi ko‘rsatiladi; umumiy rolik vaqti qayta hisoblanadi.
+- Ekran yozish rejimida Pauza/Davom etish va Studiyaga qaytish tugmalari bitta ixcham panelga jamlandi.
+- Yozuv boshqaruvlari 2,2 soniyadan so‘ng avtomatik yashiriladi va preview ustiga bosilganda qayta ko‘rinadi.
+- NEX outro davomiyligi 5,2 soniya bo‘lib qoladi; TA fayllari o‘zgartirilmadi.
+- Static syntax and layout checks completed; Android real-device visual verification remains pending.
+
 ## 0.15.0 — TA darajasidagi sahna boshqaruvi va 3D barqarorligi
 
 - Three.js animatsiyasi endi har bir sahna uchun alohida kamera, obyekt joylashuvi, masshtab va orbit harakatiga ega; oltita sahna vizual jihatdan aniqroq farqlanadi.
